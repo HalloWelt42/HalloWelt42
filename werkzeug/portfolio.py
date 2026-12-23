@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import base64
 import html
+import math
 import pathlib
 import subprocess
 import sys
@@ -35,6 +36,7 @@ SCHRIFTSCHNITTE = (
     ("Chakra Petch", "chakra-petch/files/chakra-petch-latin-600-normal.woff2", 600),
 )
 ZAEHLT_PROJEKTE = "projekte"
+MOSAIK_REIHEN = 4  # mehr Reihen drücken die Banner auf dem Deckblatt zusammen
 
 
 @dataclass(frozen=True)
@@ -142,7 +144,8 @@ def mosaik_html(profil: Profil) -> str:
     icons = "".join(
         f'<img src="{daten_url(p.icon_pfad)}" alt="{e(p.name)}">' for p in profil.projekte
     )
-    return f'<section class="mosaik">{icons}</section>'
+    spalten = math.ceil(len(profil.projekte) / MOSAIK_REIHEN)
+    return f'<section class="mosaik" style="--spalten:{spalten}">{icons}</section>'
 
 
 def seitenkopf_html(portfolio: Portfolio, nummer: int, gesamt: int) -> str:
@@ -238,8 +241,8 @@ body{font-family:"Barlow",system-ui,sans-serif;color:var(--text);-webkit-print-c
 .banner-zeile{font-size:24px;color:var(--text)}
 .banner-punkte{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .banner-punkte li{font-size:19px;color:var(--leise);background:rgba(10,15,21,.7);border-radius:3px;padding:3px 10px}
-.mosaik{flex:1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-content:center;justify-items:center;gap:12px 0}
-.mosaik img{width:54px;height:54px;object-fit:contain}
+.mosaik{flex:1;display:grid;grid-template-columns:repeat(var(--spalten),minmax(0,1fr));align-content:center;justify-items:center;gap:12px 0}
+.mosaik img{width:54px;max-width:90%;height:54px;object-fit:contain}
 
 /* Gruppenseite */
 .gruppe .anzahl{margin-top:70px;font-size:24px;color:var(--minze)}

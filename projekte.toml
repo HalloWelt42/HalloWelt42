@@ -1,4 +1,5 @@
-# Einzige Wahrheit für die Profilseite (readme.md), den Katalog aller Projekte (projekte.md) und das Portfolio.
+# Einzige Wahrheit für die Profilseite (readme.md), den Katalog aller Projekte (projekte.md), das Portfolio
+# und die Sammelseite hallowelt42.github.io.
 # Nach jeder Änderung: python3 werkzeug/profil.py (Profil und Katalog) und python3 werkzeug/portfolio.py (PDF)
 #
 # Profil:   technik       Beschriftung des Steckfelds im Rack
@@ -20,6 +21,13 @@
 #           technik Schlagworte auf dem Einschub
 #           fokus   true für das eine Projekt im großen Fokus-Einschub, dazu punkte (drei Stärken) und bild
 # Liste:    titel, eintrag = [{ repo, info }], erscheint aufklappbar unter den Kacheln
+#
+# Sammelseite hallowelt42.github.io (liest diese Datei beim Bau, Texte immer als { de, en }):
+# Projekt:  [gruppe.projekt.seite] nimmt das Projekt auf; ohne diesen Abschnitt erscheint es dort nicht
+#           art           "gross" (Motiv und eigene Seite) oder "klein" (Kachel); kennung ist Teil der Adresse
+#           gruppe        Kennung einer [[seitengruppe]]; satz: ein Satz für Kachel und Startseite
+#           nur "gross":  platz (Reihenfolge), handlung (Beschriftung der Haupttaste), beschreibung, staerken, videos
+# Buch:     [[buch]] in der Reihenfolge des Regals; begleitmaterial nennt ein öffentliches Repo
 
 [profil]
 technik = ["Python", "FastAPI", "Svelte 5", "TypeScript", "Swift", "Docker", "Raspberry Pi", "MLX"]
@@ -32,6 +40,26 @@ datei = "musik/ki-musik.mp3"
 titel = "Eigene KI-Musik"
 dauer = "04:54"
 orte = ["start", "katalog"]
+
+[[seitengruppe]]
+kennung = "spiele"
+titel = { de = "Spiele und Spaß", en = "Games and fun" }
+
+[[seitengruppe]]
+kennung = "video-und-ton"
+titel = { de = "Video und Ton", en = "Video and audio" }
+
+[[seitengruppe]]
+kennung = "lesen-und-ordnen"
+titel = { de = "Lesen und Ordnen", en = "Reading and organising" }
+
+[[seitengruppe]]
+kennung = "alltag"
+titel = { de = "Alltag", en = "Everyday" }
+
+[[seitengruppe]]
+kennung = "entwickler"
+titel = { de = "Für Entwickler", en = "For developers" }
 
 [[gruppe]]
 titel = "Video und Audio"
@@ -49,6 +77,20 @@ technik = ["Python", "Svelte", "Docker"]
 fokus = true
 punkte = ["Abos, die sich selbst pflegen", "Suche nach Wort und nach Bedeutung", "Rechner, Handy und Uhr spielen zusammen"]
 bild = "bilder/tubevault-geraete.jpg"
+
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "tubevault"
+gruppe = "video-und-ton"
+platz = 8
+handlung = "einrichten"
+satz = { de = "Das eigene Videoarchiv für zu Hause", en = "Your own video archive at home" }
+beschreibung = { de = "TubeVault holt neue Videos aus deinen Abos, ordnet sie und findet sie wieder. Alles liegt auf deiner eigenen Hardware. Es läuft auf einem Raspberry Pi 5 und überall sonst, wo es Docker gibt.", en = "TubeVault fetches new videos from your subscriptions, sorts them and finds them again. Everything is stored on your own hardware. It runs on a Raspberry Pi 5 and anywhere else Docker does." }
+staerken = [
+  { symbol = "abo", titel = { de = "Abos pflegen sich selbst", en = "Subscriptions run themselves" }, text = { de = "Neue Videos kommen in kleinen Portionen von allein", en = "New videos arrive on their own, a few at a time" } },
+  { symbol = "suche", titel = { de = "Suche nach Wort und Sinn", en = "Search by word and meaning" }, text = { de = "Auch in Transkripten, mit KI auf dem eigenen Rechner", en = "In transcripts, too, with AI on your own computer" } },
+  { symbol = "telefon", titel = { de = "Handy als Fernbedienung", en = "Your phone is the remote" }, text = { de = "Die Wiedergabe wechselt zwischen Rechner und Handy", en = "Playback moves between computer and phone" } },
+]
 
 [[gruppe.projekt]]
 name = "CuttOffl"
@@ -78,6 +120,24 @@ repo = "RadioHub"
 top = 2
 akzent = "#5b9dff"
 technik = ["Svelte", "Python", "JavaScript"]
+link = "https://hallowelt42.github.io/RadioHub/"
+
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "radiohub"
+gruppe = "video-und-ton"
+platz = 3
+handlung = "anhoeren"
+satz = { de = "Internetradio und Podcasts in HiFi-Optik", en = "Internet radio and podcasts with a hi-fi look" }
+beschreibung = { de = "Über 50.000 Sender und deine Podcasts, bedient wie eine HiFi-Anlage. RadioHub Basic läuft sofort im Browser. RadioHub PRO ist für den eigenen kleinen Server gemacht, nimmt Sendungen auf und spult laufendes Radio zurück.", en = "More than 50,000 stations plus your podcasts, with the controls of a hi-fi system. RadioHub Basic runs right in your browser. RadioHub PRO is made for your own small server, records shows and rewinds live radio." }
+staerken = [
+  { symbol = "suche", titel = { de = "Den richtigen Sender finden", en = "Find the right station" }, text = { de = "Nach Sprache, Genre und Qualität filtern", en = "Filter by language, genre and quality" } },
+  { symbol = "teilen", titel = { de = "Stelle verschicken", en = "Share a moment" }, text = { de = "Ein Link führt genau zu dieser Stelle der Folge", en = "A link takes your friends to that exact spot in the episode" } },
+  { symbol = "wecker", titel = { de = "Radiowecker", en = "Radio alarm clock" }, text = { de = "Quer auf dem Nachttisch wird das Telefon zum Wecker", en = "Lay your phone sideways on the nightstand and it becomes an alarm clock" } },
+]
+videos = [
+  { youtube = "f787WI2_3ys", titel = { de = "Silvestershow und Lichteffekte", en = "New Year's Eve show and light effects" } },
+]
 
 [[gruppe.projekt]]
 name = "TransPlay"
@@ -127,6 +187,12 @@ info = "Übersetzt Webseiten mit lokaler KI und freier Übersetzungsmaschine"
 icon = "translatr.png"
 repo = "translatr-chrome-extention"
 
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "translatr"
+gruppe = "alltag"
+satz = { de = "Übersetzt Webseiten über deinen eigenen Übersetzungsdienst", en = "Translates web pages through your own translation service" }
+
 [[gruppe.projekt]]
 name = "Federflink"
 ausblenden = true
@@ -139,6 +205,12 @@ name = "morf-gpt"
 info = "Wissensbibliothek und Chat über Erklärvideos"
 icon = "morf-gpt.svg"
 repo = "morf-gpt"
+
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "morf-gpt"
+gruppe = "lesen-und-ordnen"
+satz = { de = "Fragen an Erklärvideos stellen, die Antwort nennt die Stelle im Video", en = "Ask questions about explainer videos and get the exact spot in the video" }
 
 [[gruppe]]
 titel = "KI-Verbund"
@@ -186,11 +258,39 @@ info = "Die eigene Wolke im Keller: Dateispeicher für Familie und Haushalt"
 icon = "kellerwolke.svg"
 repo = "kellerwolke"
 
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "kellerwolke"
+gruppe = "lesen-und-ordnen"
+platz = 12
+handlung = "einrichten"
+satz = { de = "Der eigene Dateispeicher für Familie und Haushalt", en = "Your own file storage for family and home" }
+beschreibung = { de = "Fotos, Dokumente und Videos liegen auf deinem eigenen Server. Du erreichst sie im Browser oder über WebDAV wie ein Laufwerk. Kellerwolke läuft mit Docker.", en = "Photos, documents and videos live on your own server. Reach them in your browser or through WebDAV, just like a drive. Kellerwolke runs with Docker." }
+staerken = [
+  { symbol = "verlauf", titel = { de = "Alte Fassungen", en = "Earlier versions" }, text = { de = "Jede Version einer Datei bleibt erhalten", en = "Every version of a file is kept" } },
+  { symbol = "abspielen", titel = { de = "Gleich ansehen", en = "View it right away" }, text = { de = "Bilder, Musik und Videos öffnen sich im Browser", en = "Pictures, music and videos open in the browser" } },
+  { symbol = "telefon", titel = { de = "Eigene Ansicht am Telefon", en = "Made for your phone, too" }, text = { de = "Stöbern und Bilder hochladen", en = "Browse and upload pictures" } },
+]
+
 [[gruppe.projekt]]
 name = "Pinnwand"
 info = "Modulare Kanban-Plattform"
 icon = "pinnwand.svg"
 repo = "Pinnwand"
+
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "pinnwand"
+gruppe = "lesen-und-ordnen"
+platz = 11
+handlung = "einrichten"
+satz = { de = "Aufgaben planen und Zeit erfassen", en = "Plan tasks and track time" }
+beschreibung = { de = "Boards mit Karten, Terminen und Checklisten, für dich allein oder mit anderen. Die Arbeitszeit misst du direkt an der Karte. Pinnwand arbeitet mit der Kellerwolke zusammen, dort liegen Konten und Dateien.", en = "Boards with cards, dates and checklists, for yourself or together with others. Track your working time right on the card. Pinnwand works together with Kellerwolke, which holds the accounts and files." }
+staerken = [
+  { symbol = "regler", titel = { de = "Boards nach Maß", en = "Boards made to measure" }, text = { de = "Spalten, Felder und Rollen stellst du selbst ein", en = "Set up columns, fields and roles yourself" } },
+  { symbol = "uhr", titel = { de = "Zeit im Blick", en = "Keep track of time" }, text = { de = "Mit Stundenzettel, Urlaub und Berichten", en = "With timesheets, holidays and reports" } },
+  { symbol = "telefon", titel = { de = "Eigene Ansicht am Telefon", en = "Made for your phone, too" }, text = { de = "Karten anlegen, auch per Sprache", en = "Create cards, even by voice" } },
+]
 
 [[gruppe.projekt]]
 name = "BücherFreunde"
@@ -201,11 +301,31 @@ top = 4
 akzent = "#4f86ff"
 technik = ["Svelte", "Python"]
 
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "buecherfreunde"
+gruppe = "lesen-und-ordnen"
+platz = 9
+handlung = "einrichten"
+satz = { de = "Die eigene Bibliothek, vom Regal bis zum Vorlesen", en = "Your own library, from the shelf to reading aloud" }
+beschreibung = { de = "PDF, EPUB und Textdateien stehen in einem Regal, gemacht für 50.000 Bücher und mehr. Lesen, markieren und suchen geht am Rechner und am Telefon. BücherFreunde läuft mit Docker auf dem Raspberry Pi oder dem Mac.", en = "PDF, EPUB and text files share one shelf, built for 50,000 books and more. Read, highlight and search on your computer or your phone. BücherFreunde runs with Docker on a Raspberry Pi or a Mac." }
+staerken = [
+  { symbol = "lesen", titel = { de = "Zwei Ansichten", en = "Two views" }, text = { de = "PDF wie gedruckt oder als ruhig gesetzter Text", en = "PDFs as printed or as calmly set text" } },
+  { symbol = "hoeren", titel = { de = "Vorlesen", en = "Read aloud" }, text = { de = "Der gesprochene Satz ist markiert, eine Schlafuhr gibt es auch", en = "The spoken sentence is highlighted, and there is a sleep timer" } },
+  { symbol = "code", titel = { de = "Code ausprobieren", en = "Run the code" }, text = { de = "Beispiele aus Fachbüchern laufen direkt neben dem Text", en = "Examples from programming books run right next to the text" } },
+]
+
 [[gruppe.projekt]]
 name = "Fähre"
 info = "Dateiaustausch zwischen Mac und Android-Telefon im Browser"
 icon = "faehre.svg"
 repo = "faehre"
+
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "faehre"
+gruppe = "lesen-und-ordnen"
+satz = { de = "Dateien zwischen Mac und Android-Telefon hin und her ziehen", en = "Drag files back and forth between a Mac and an Android phone" }
 
 [[gruppe.projekt]]
 name = "FavManager"
@@ -214,12 +334,87 @@ icon = "favmanager.svg"
 repo = "chrome-favoriten-manager"
 link = "https://chromewebstore.google.com/detail/favgrid-premium-speed-dia/geejnpkdghbagijcpenmpaggcpbcancg"
 
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "favmanager"
+gruppe = "lesen-und-ordnen"
+platz = 14
+handlung = "installieren"
+satz = { de = "Lieblingsseiten als Kacheln in jedem neuen Tab", en = "Your favourite sites as tiles in every new tab" }
+beschreibung = { de = "Jeder neue Tab zeigt deine Favoriten, in Gruppen sortiert und vor deinem eigenen Hintergrund. Alles bleibt in deinem Browser. Im Store heißt die Erweiterung FavGrid.", en = "Every new tab shows your favourites, sorted into groups in front of your own background. Everything stays in your browser. In the store, the extension is called FavGrid." }
+staerken = [
+  { symbol = "schutz", titel = { de = "Nichts geht verloren", en = "Nothing gets lost" }, text = { de = "Mit Papierkorb und automatischen Sicherungen", en = "With a recycle bin and automatic backups" } },
+  { symbol = "bilder", titel = { de = "Findet die Symbole selbst", en = "Finds the icons for you" }, text = { de = "Auch für Dienste im eigenen Netz", en = "Even for services on your own network" } },
+  { symbol = "suche", titel = { de = "Ein Feld für alles", en = "One box for everything" }, text = { de = "Favoriten, Adressen und Websuche", en = "Favourites, addresses and web search" } },
+]
+
 [[gruppe.projekt]]
 name = "DevRadar"
 ausblenden = true
 info = "Lokale Projekte auf dem Mac finden und ordnen"
 icon = "devradar.svg"
 repo = "macos-dev-organizer"
+
+[[gruppe.projekt]]
+name = "MarkdownCraft"
+info = "Notizen und Wiki aus Textdateien, auch mit Handschrift"
+icon = "markdowncraft.png"
+repo = "MarkdownCraft"
+link = "https://hallowelt42.github.io/MarkdownCraft/"
+
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "markdowncraft"
+gruppe = "lesen-und-ordnen"
+platz = 4
+handlung = "ausprobieren"
+satz = { de = "Notizen und Wiki, auch mit der Hand geschrieben", en = "Notes and a wiki, handwriting included" }
+beschreibung = { de = "Tippen am Rechner oder auf dem Tablet mit dem Stift direkt auf die Seite schreiben. Deine Texte sind einfache Textdateien, die auch andere Programme lesen. MarkdownCraft Basic läuft sofort im Browser, MarkdownCraft Pro gleicht alle Geräte über deinen eigenen Server ab.", en = "Type on your computer or write on the page with a pen on your tablet. Your texts are plain text files that other programs can read, too. MarkdownCraft Basic runs right in your browser, MarkdownCraft Pro syncs all your devices through your own server." }
+staerken = [
+  { symbol = "stift", titel = { de = "Schreiben wie auf Papier", en = "Write like on paper" }, text = { de = "Füller, Bleistift und Marker, die Hand darf aufliegen", en = "Fountain pen, pencil and marker, and your hand may rest on the screen" } },
+  { symbol = "verbinden", titel = { de = "Alles hängt zusammen", en = "Everything connects" }, text = { de = "Seiten verlinken, verschlagworten und wiederfinden", en = "Link pages, tag them and find them again" } },
+  { symbol = "offline", titel = { de = "Auch ohne Netz", en = "Works offline" }, text = { de = "Einmal geöffnet, startet und speichert es überall", en = "Open it once and it starts and saves anywhere" } },
+]
+
+[[gruppe.projekt]]
+name = "Nachschlag"
+info = "Lexika und Handbücher offline lesen und durchsuchen"
+icon = "nachschlag.png"
+repo = "nachschlag"
+
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "nachschlag"
+gruppe = "lesen-und-ordnen"
+platz = 10
+handlung = "einrichten"
+satz = { de = "Ganze Lexika lesen und durchsuchen, auch ohne Internet", en = "Read and search whole encyclopedias, even without internet" }
+beschreibung = { de = "Viele Lexika, Handbücher und Kurse gibt es frei als ZIM-Datei. Nachschlag lädt sie auf deinen Rechner und macht daraus ein Nachschlagewerk für den Browser. Es läuft mit Docker in deinem eigenen Netz.", en = "Many encyclopedias, manuals and courses are freely available as ZIM files. Nachschlag downloads them to your computer and turns them into a reference work for your browser. It runs with Docker on your own network." }
+staerken = [
+  { symbol = "suche", titel = { de = "Schnell gefunden", en = "Quickly found" }, text = { de = "Vorschläge beim Tippen, auch bei Tippfehlern", en = "Suggestions as you type, even with typos" } },
+  { symbol = "notiz", titel = { de = "Eigene Notizen", en = "Your own notes" }, text = { de = "An jeder Stelle und nach Themen gesammelt", en = "Anywhere in the text, collected by topic" } },
+  { symbol = "buch", titel = { de = "Thema als Buch", en = "Turn a topic into a book" }, text = { de = "Gesammelte Artikel werden zu EPUB oder PDF", en = "Collected articles become an EPUB or PDF" } },
+]
+
+[[gruppe.projekt]]
+name = "Scanstation"
+info = "Ein Einzugsscanner für alle Geräte im Heimnetz"
+icon = "scanstation.svg"
+repo = "scanstation"
+
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "scanstation"
+gruppe = "lesen-und-ordnen"
+platz = 13
+handlung = "einrichten"
+satz = { de = "Ein Scanner für alle Geräte im Haus", en = "One scanner for every device at home" }
+beschreibung = { de = "Papier einlegen, der Scan startet von selbst. Im Browser drehst und ordnest du die Seiten und speicherst sie als PDF. Die Scanstation läuft auf dem Mac, an dem der Scanner hängt.", en = "Put in the paper and the scan starts by itself. In your browser you rotate and sort the pages and save them as a PDF. Scanstation runs on the Mac your scanner is connected to." }
+staerken = [
+  { symbol = "stecker", titel = { de = "Ohne Treiber", en = "No drivers" }, text = { de = "Für Einzugsscanner, die eSCL sprechen", en = "For document scanners that speak eSCL" } },
+  { symbol = "ordner", titel = { de = "Ablage nach Wahl", en = "Save where you like" }, text = { de = "Ordner, Laufwerk, NAS oder WebDAV", en = "Folder, drive, NAS or WebDAV" } },
+  { symbol = "code", titel = { de = "Offen für Apps", en = "Open to apps" }, text = { de = "Eigene Programme holen fertige Scans ab", en = "Your own programs can pick up finished scans" } },
+]
 
 [[gruppe]]
 titel = "Lernen"
@@ -238,11 +433,38 @@ info = "Lernkarten-Plattform für mehrere Nutzer"
 icon = "learning-by-tooling.svg"
 repo = "Learning-By-Tooling"
 
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "learning-by-tooling"
+gruppe = "lesen-und-ordnen"
+platz = 15
+handlung = "einrichten"
+satz = { de = "Lernkarten für dich und deine Gruppe", en = "Flashcards for you and your group" }
+beschreibung = { de = "Schreib deine Karten selbst oder lass dir welche aus deinen Unterlagen vorschlagen. Jeder lernt mit eigenem Konto und eigenem Fortschritt. Learning-By-Tooling läuft mit Docker auf deinem eigenen Server.", en = "Write your own cards or get suggestions based on your documents. Everyone learns with their own account and their own progress. Learning-By-Tooling runs with Docker on your own server." }
+staerken = [
+  { symbol = "karten", titel = { de = "Vier Arten zu lernen", en = "Four ways to learn" }, text = { de = "Aufdecken, auswählen, frei antworten oder in Abständen wiederholen", en = "Flip, choose, answer freely or repeat at intervals" } },
+  { symbol = "ki", titel = { de = "KI auf dem eigenen Rechner", en = "AI on your own computer" }, text = { de = "Sie erklärt Karten und bewertet Antworten", en = "It explains cards and grades answers" } },
+  { symbol = "abzeichen", titel = { de = "Stufen und Abzeichen", en = "Levels and badges" }, text = { de = "30 Stufen halten dich bei Laune", en = "30 levels keep you going" } },
+]
+
 [[gruppe.projekt]]
 name = "Knospe"
 info = "Lehr-Grundgerüst: PHP 8.5 ohne Framework, Svelte 5, PostgreSQL"
 icon = "knospe.svg"
 repo = "Knospe"
+
+[[gruppe.projekt]]
+name = "Digitales Leben"
+info = "Magazin rund um Technik: Anleitungen, Messungen, Erfahrungen"
+icon = "digitales-leben.svg"
+repo = "digitales-leben"
+link = "https://hallowelt42.github.io/digitales-leben/"
+
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "digitales-leben"
+gruppe = "lesen-und-ordnen"
+satz = { de = "Magazin mit Anleitungen, Messungen und Erfahrungen rund um Technik", en = "A magazine with guides, measurements and hands-on tech stories, in German" }
 
 [[gruppe]]
 titel = "Alltag und Spiel"
@@ -255,11 +477,23 @@ info = "Eigenständige Wetter-App für Rechner und Handy"
 icon = "wetterwarte.svg"
 repo = "Wetterwarte"
 
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "wetterwarte"
+gruppe = "alltag"
+satz = { de = "Wetter aus Kacheln, mit Karte und Regenradar", en = "Weather in tiles, with a map and rain radar" }
+
 [[gruppe.projekt]]
 name = "Mini-Wetter"
 info = "Wetter weltweit in der Werkzeugleiste des Browsers"
 icon = "mini-wetter.png"
 repo = "free-mini-weather-chrome-extention"
+
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "mini-wetter"
+gruppe = "alltag"
+satz = { de = "Das Wetter weltweit, oben in der Leiste des Browsers", en = "Weather worldwide, right in your browser toolbar" }
 
 [[gruppe.projekt]]
 name = "PaläddyFix"
@@ -268,12 +502,91 @@ icon = "palaeddyfix.svg"
 repo = "PalaeddyFix"
 link = "https://hallowelt42.github.io/PalaeddyFix/"
 
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "palaeddyfix"
+gruppe = "alltag"
+satz = { de = "Holt die Farben aus einem Bild und macht eine Palette daraus", en = "Picks the colours from an image and turns them into a palette" }
+
 [[gruppe.projekt]]
 name = "Klotz"
 info = "Block-Puzzle, offline und ohne Tracker, direkt im Browser spielbar"
 icon = "klotz.svg"
 repo = "Web-Game-Klotz"
 link = "https://hallowelt42.github.io/Web-Game-Klotz/"
+
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "klotz"
+gruppe = "spiele"
+satz = { de = "Block-Puzzle mit sechs Spielarten, auch ohne Netz", en = "A block puzzle with six game modes, works offline" }
+
+[[gruppe.projekt]]
+name = "Puzzta"
+info = "Puzzeln im Browser, ohne Anmeldung, bis 1000 Teile"
+icon = "puzzta.png"
+repo = "puzzta-spielen"
+link = "https://hallowelt42.github.io/puzzta-spielen/"
+
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "puzzta"
+gruppe = "spiele"
+platz = 1
+handlung = "spielen"
+satz = { de = "Puzzeln im Browser, mit über 100 Motiven", en = "Jigsaw puzzles in your browser, with more than 100 pictures" }
+beschreibung = { de = "Motiv aussuchen, Teile auskippen, loslegen. Puzzta läuft am Computer, auf dem Tablet und am Telefon und merkt sich jede angefangene Runde. Anmelden musst du dich nicht.", en = "Pick a picture, tip out the pieces and start. Puzzta runs on computers, tablets and phones and remembers every puzzle you have started. There is nothing to sign up for." }
+staerken = [
+  { symbol = "bilder", titel = { de = "Sechs Themen", en = "Six themes" }, text = { de = "Mit etwa 50 bis 1000 Teilen", en = "From around 50 to 1000 pieces" } },
+  { symbol = "schirm", titel = { de = "Zwei Bildschirme", en = "Two screens" }, text = { de = "Der Kasten mit den Teilen bekommt ein eigenes Fenster", en = "The box of pieces gets a window of its own" } },
+  { symbol = "offline", titel = { de = "Auch ohne Netz", en = "Works offline" }, text = { de = "Als App installiert spielst du überall weiter", en = "Install it as an app and keep playing anywhere" } },
+]
+
+[[gruppe.projekt]]
+name = "Countdown"
+info = "Countdown bis Neujahr, mit Feuerwerk im Browser"
+icon = "countdown.svg"
+repo = "Countdown"
+link = "https://hallowelt42.github.io/Countdown/"
+
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "countdown"
+gruppe = "spiele"
+platz = 2
+handlung = "ansehen"
+satz = { de = "Countdown bis Neujahr, mit Feuerwerk im Browser", en = "A New Year countdown with fireworks in your browser" }
+beschreibung = { de = "Die Seite zählt jedes Jahr von allein auf Silvester herunter. Um Mitternacht steigt das Feuerwerk über einer Stadt am Wasser. Wer nicht warten mag, startet einfach die Vorschau.", en = "The page counts down to New Year's Eve, every year, all by itself. At midnight the fireworks go up over a city by the water. If you can't wait, just start the preview." }
+staerken = [
+  { symbol = "feuerwerk", titel = { de = "Jede Menge Raketen", en = "Plenty of rockets" }, text = { de = "Herzen, Ringe, Goldregen, Heuler und Serienknaller", en = "Hearts, rings, golden rain, screamers and firecrackers" } },
+  { symbol = "ton", titel = { de = "Echte Knalle", en = "Real bangs" }, text = { de = "Aus Aufnahmen, mit Hall und Entfernung", en = "From recordings, with echo and distance" } },
+  { symbol = "sprache", titel = { de = "20 Sprachen", en = "20 languages" }, text = { de = "Auch im Vollbild und am Telefon", en = "Full screen and on your phone, too" } },
+]
+
+[[gruppe.projekt]]
+name = "Samtpfote"
+info = "Kleine Katze als Begleiterin für Webseiten"
+icon = "samtpfote.png"
+repo = "samtpfote"
+link = "https://hallowelt42.github.io/samtpfote/"
+
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "samtpfote"
+gruppe = "spiele"
+satz = { de = "Eine kleine Katze, die auf deiner Webseite wohnt", en = "A little cat that lives on your website" }
+
+[[gruppe.projekt]]
+name = "Einheitspreis"
+info = "Preis je Einheit beim Online-Einkauf, als Browser-Erweiterung"
+icon = "einheitspreis.png"
+repo = "einheitspreis"
+
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "einheitspreis"
+gruppe = "alltag"
+satz = { de = "Zeigt beim Online-Einkauf den Preis je Liter, Kilo oder Terabyte", en = "Shows the price per litre, kilo or terabyte when you shop online" }
 
 [[gruppe]]
 titel = "Hardware und Server"
@@ -322,6 +635,21 @@ name = "Strukturblick"
 info = "JSON, XML, CSV, YAML und Tabellen bildhaft darstellen"
 icon = "strukturblick.svg"
 repo = "Strukturblick"
+link = "https://hallowelt42.github.io/Strukturblick/"
+
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "strukturblick"
+gruppe = "entwickler"
+platz = 7
+handlung = "ausprobieren"
+satz = { de = "JSON, CSV und YAML als Baum und Tabelle", en = "JSON, CSV and YAML as a tree and a table" }
+beschreibung = { de = "Datei öffnen und sehen, was drinsteckt: als Baum, als Tabelle oder im Editor. Was du in der einen Ansicht änderst, steht sofort in allen anderen. Im Browser bleiben deine Daten auf deinem Gerät.", en = "Open a file and see what's inside, as a tree, as a table or in the editor. Change something in one view and all the others follow. In the browser, your data stays on your device." }
+staerken = [
+  { symbol = "kopieren", titel = { de = "Pfad kopieren", en = "Copy the path" }, text = { de = "Fertig für jq, PHP, Python und TypeScript", en = "Ready for jq, PHP, Python and TypeScript" } },
+  { symbol = "schutz", titel = { de = "Schont deine Datei", en = "Gentle on your file" }, text = { de = "Kommentare und Formatierung bleiben erhalten", en = "Comments and formatting stay as they were" } },
+  { symbol = "zurueck", titel = { de = "Alles rückgängig", en = "Undo anything" }, text = { de = "Der Verlauf übersteht auch das Neuladen", en = "The history even survives a reload" } },
+]
 
 [[gruppe.projekt]]
 name = "Iconify"
@@ -354,6 +682,20 @@ top = 3
 akzent = "#ffa400"
 technik = ["HTML", "CSS", "JavaScript"]
 
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "hifi-regler"
+gruppe = "video-und-ton"
+platz = 5
+handlung = "ausprobieren"
+satz = { de = "Regler, Zeiger und Anzeigen wie an echten Geräten", en = "Knobs, needles and displays like on real equipment" }
+beschreibung = { de = "Drehregler, Kippschalter, Pegel und Leuchtziffern zum Anfassen, gebaut mit HTML, CSS und SVG. Die Vorführung reicht vom einzelnen Knopf bis zum ganzen Studio. Ausprobieren darf sie jeder, für eigene Projekte frag bitte vorher.", en = "Knobs, toggle switches, level meters and glowing digits you can play with, built with HTML, CSS and SVG. The demo goes from a single button to a whole studio. Everyone is welcome to try it, please ask before using it in your own projects." }
+staerken = [
+  { symbol = "hand", titel = { de = "Fühlt sich echt an", en = "Feels real" }, text = { de = "Mit Maus, Mausrad, Tastatur oder Finger", en = "With mouse, wheel, keyboard or finger" } },
+  { symbol = "material", titel = { de = "Metall, Lack und Glas", en = "Metal, paint and glass" }, text = { de = "Hell und dunkel, in drei Effektstufen", en = "Light and dark, with three levels of effects" } },
+  { symbol = "groesse", titel = { de = "Passt sich an", en = "Fits any size" }, text = { de = "Vom Telefon bis zum großen Bildschirm", en = "From a phone to a large screen" } },
+]
+
 [[gruppe.projekt]]
 name = "Pixel Editor"
 info = "Pixel-Art-Editor für macOS, Windows und Linux"
@@ -366,12 +708,24 @@ info = "Svelte-5-Unterstützung für die IDE"
 icon = "svelte-plugin.svg"
 repo = "svelte5-4jb-plugin"
 
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "svelte-plugin"
+gruppe = "entwickler"
+satz = { de = "Svelte 5 in der Entwicklungsumgebung: Farben, Faltung, Navigation", en = "Svelte 5 in your IDE: highlighting, folding and navigation" }
+
 [[gruppe.projekt]]
 name = "ClaudeLimit"
 info = "Zeigt das Nutzungslimit des KI-Assistenten im Browser"
 icon = "claudelimit.png"
 repo = "claude-limit-chrome-addon"
 link = "https://chromewebstore.google.com/detail/dashboard-for-claude/iiimpoehijcfemfgpngdogcnaaooajhf"
+
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "claudelimit"
+gruppe = "entwickler"
+satz = { de = "Zeigt im Browser, wie viel vom Limit des KI-Assistenten verbraucht ist", en = "Shows in your browser how much of the AI assistant's limit is used up" }
 
 [[gruppe.projekt]]
 name = "Qt-Komponenten"
@@ -397,6 +751,105 @@ name = "Redaxo-Docker"
 info = "Entwicklungsumgebung für Redaxo in Docker"
 icon = "redaxo-docker.svg"
 repo = "redaxo_new_workaround"
+
+[[gruppe.projekt]]
+name = "Designkatalog"
+info = "Vollständige Designs mit Bauteilen und Beispielseiten"
+icon = "designkatalog.svg"
+repo = "Designkatalog"
+link = "https://hallowelt42.github.io/Designkatalog/"
+
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "designkatalog"
+gruppe = "entwickler"
+platz = 6
+handlung = "ansehen"
+satz = { de = "Ganze Designs zum Durchblättern und Ausprobieren", en = "Complete designs to browse and try out" }
+beschreibung = { de = "Jedes Design ist ein fertiger Baukasten mit Schriften, Formularen, Bausteinen und Effekten. Beispielseiten zeigen, wie es als Blog, als Nachrichtenseite oder als Programm am Rechner wirkt.", en = "Every design is a complete kit with type, forms, components and effects. Sample pages show how it looks as a blog, a news site or a desktop program." }
+staerken = [
+  { symbol = "telefon", titel = { de = "Auf jedem Gerät", en = "On every device" }, text = { de = "Ansicht für Telefon, Tablet und Rechner", en = "Previews for phone, tablet and computer" } },
+  { symbol = "etikett", titel = { de = "Alles hat einen Namen", en = "Everything has a name" }, text = { de = "Element anklicken und seine Kennung kopieren", en = "Click an element and copy its identifier" } },
+  { symbol = "bilder", titel = { de = "Symbole zum Mitnehmen", en = "Icons to take away" }, text = { de = "Frei nutzbar, wenn du die Quelle verlinkst", en = "Free to use if you link to the source" } },
+]
+
+[[gruppe.projekt]]
+name = "Modelllager"
+info = "KI-Modelle auf dem Mac ordnen, Doppel finden, auslagern"
+icon = "modelllager.png"
+repo = "Modelllager"
+
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "modelllager"
+gruppe = "entwickler"
+satz = { de = "KI-Modelle auf dem Mac ordnen, Doppel finden, Platz schaffen", en = "Sort the AI models on your Mac, find duplicates and free up space" }
+
+[[buch]]
+kennung = "grundstein"
+titel = "Grundstein"
+untertitel = "Modernes PHP von der Installation bis zur sauberen Architektur"
+seiten = 1412
+satz = { de = "Vom ersten Skript bis zum sauber gebauten Backend, jedes Beispiel ist mit PHP 8.4 geprüft", en = "From your first script to a cleanly built backend, every example checked with PHP 8.4" }
+begleitmaterial = "Grundstein_Begleitmaterial_zum_Buch"
+
+[[buch]]
+kennung = "technologie-kompendium"
+titel = "Technologie-Kompendium"
+untertitel = "Eine erzählte Gesamtschau von Wissenschaft und Technik"
+seiten = 1242
+satz = { de = "Von den Naturgesetzen bis an die Grenzen des Wissens, geschrieben für Neugierige", en = "From the laws of nature to the edge of knowledge, written for curious people" }
+
+[[buch]]
+kennung = "ki-modelle-lokal"
+titel = "KI-Modelle lokal"
+untertitel = "Nachschlagewerk lokal lauffähiger Modelle"
+seiten = 703
+satz = { de = "119 Modelle für den eigenen Rechner mit Steckbrief, Speicherbedarf und Fallstricken, Stand 3. November 2026", en = "119 models for your own computer with profiles, memory needs and pitfalls, as of 3 November 2026" }
+
+[[buch]]
+kennung = "api-dokumentation"
+titel = "API-Dokumentation"
+untertitel = "Vom HTTP-Request zur lebendigen Referenz"
+seiten = 236
+satz = { de = "Schnittstellen so beschreiben, dass andere sie gern benutzen", en = "How to describe interfaces so that others enjoy using them" }
+
+[[buch]]
+kennung = "hexagonal"
+titel = "Hexagonal"
+untertitel = "Vom Sechseck in der Natur zur Spielwelt auf der Kugel"
+seiten = 187
+satz = { de = "Gitter, Koordinaten und Spielmechanik, von der Bienenwabe bis zum Planeten", en = "Grids, coordinates and game mechanics, from the honeycomb to the planet" }
+begleitmaterial = "Hexagonal_Begleitmaterial_zum_Buch"
+
+[[buch]]
+kennung = "discord"
+titel = "Discord-Server und Bots"
+untertitel = "Vom ersten eigenen Server bis zum produktiv gehosteten Bot"
+seiten = 148
+satz = { de = "Einen Server einrichten, Rollen verstehen und mit Python einen eigenen Bot bauen", en = "Set up a server, understand roles and build your own bot with Python" }
+
+[[buch]]
+kennung = "llms-in-der-praxis"
+titel = "LLMs in der Praxis"
+untertitel = "Vom Konzept zum eigenen Wissensagenten"
+seiten = 134
+satz = { de = "Verstehen, wie Sprachmodelle arbeiten, und einen eigenen Helfer damit bauen", en = "Understand how language models work and build your own assistant with them" }
+begleitmaterial = "LLMs_in_der_Praxis_begleitmaterial_zum_Buch"
+
+[[buch]]
+kennung = "warum-schweigt-das-all"
+titel = "Warum schweigt das All?"
+untertitel = "Fragen danach, ob wir allein im Universum sind, und mögliche Antworten"
+seiten = 111
+satz = { de = "Von der Geburt der Sterne bis zu der Frage, ob die Erde ein Glücksfall ist", en = "From the birth of stars to the question of whether Earth is a lucky accident" }
+
+[[buch]]
+kennung = "voyager-1"
+titel = "Voyager 1"
+untertitel = "Die weiteste Reise der Menschheit"
+seiten = 63
+satz = { de = "Die Geschichte der Raumsonde vom Start 1977 bis in den Raum zwischen den Sternen", en = "The story of the space probe from its launch in 1977 to the space between the stars" }
 
 [[liste]]
 titel = "Weitere Projekte"

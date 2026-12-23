@@ -1,4 +1,7 @@
-"""Datenmodell der Projektübersicht: liest projekte.toml, die einzige Wahrheit für Profil, Katalog und Portfolio."""
+"""Datenmodell der Projektübersicht: liest projekte.toml, die einzige Wahrheit für Profil, Katalog und Portfolio.
+
+Die Sammelseite hallowelt42.github.io liest dieselbe Datei mit eigenem Werkzeug.
+"""
 from __future__ import annotations
 
 import pathlib
@@ -115,6 +118,7 @@ class Profil:
 
 def _projekt(roh: dict) -> Projekt:
     werte = dict(roh)
+    werte.pop("seite", None)  # gehört der Sammelseite hallowelt42.github.io, die liest und prüft es selbst
     for feld in ("technik", "punkte"):
         if feld in werte:
             werte[feld] = tuple(werte[feld])
