@@ -433,20 +433,6 @@ info = "Lernkarten-Plattform für mehrere Nutzer"
 icon = "learning-by-tooling.svg"
 repo = "Learning-By-Tooling"
 
-[gruppe.projekt.seite]
-art = "gross"
-kennung = "learning-by-tooling"
-gruppe = "lesen-und-ordnen"
-platz = 15
-handlung = "einrichten"
-satz = { de = "Lernkarten für dich und deine Gruppe", en = "Flashcards for you and your group" }
-beschreibung = { de = "Schreib deine Karten selbst oder lass dir welche aus deinen Unterlagen vorschlagen. Jeder lernt mit eigenem Konto und eigenem Fortschritt. Learning-By-Tooling läuft mit Docker auf deinem eigenen Server.", en = "Write your own cards or get suggestions based on your documents. Everyone learns with their own account and their own progress. Learning-By-Tooling runs with Docker on your own server." }
-staerken = [
-  { symbol = "karten", titel = { de = "Vier Arten zu lernen", en = "Four ways to learn" }, text = { de = "Aufdecken, auswählen, frei antworten oder in Abständen wiederholen", en = "Flip, choose, answer freely or repeat at intervals" } },
-  { symbol = "ki", titel = { de = "KI auf dem eigenen Rechner", en = "AI on your own computer" }, text = { de = "Sie erklärt Karten und bewertet Antworten", en = "It explains cards and grades answers" } },
-  { symbol = "abzeichen", titel = { de = "Stufen und Abzeichen", en = "Levels and badges" }, text = { de = "30 Stufen halten dich bei Laune", en = "30 levels keep you going" } },
-]
-
 [[gruppe.projekt]]
 name = "Knospe"
 info = "Lehr-Grundgerüst: PHP 8.5 ohne Framework, Svelte 5, PostgreSQL"
