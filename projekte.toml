@@ -95,7 +95,7 @@ staerken = [
 
 [[gruppe.projekt]]
 name = "CuttOffl"
-info = "Videoschnitt-Studio im Browser"
+info = "Videoschnitt für den Mac"
 icon = "cuttoffl.svg"
 repo = "CuttOffl"
 
