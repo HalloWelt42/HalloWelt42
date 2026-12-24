@@ -83,7 +83,7 @@ bild = "bilder/tubevault-geraete.jpg"
 art = "gross"
 kennung = "tubevault"
 gruppe = "video-und-ton"
-platz = 8
+platz = 9
 handlung = "einrichten"
 satz = { de = "Das eigene Videoarchiv für zu Hause", en = "Your own video archive at home" }
 beschreibung = { de = "TubeVault holt neue Videos aus deinen Abos, ordnet sie und findet sie wieder. Alles liegt auf deiner eigenen Hardware. Es läuft auf einem Raspberry Pi 5 und überall sonst, wo es Docker gibt.", en = "TubeVault fetches new videos from your subscriptions, sorts them and finds them again. Everything is stored on your own hardware. It runs on a Raspberry Pi 5 and anywhere else Docker does." }
@@ -127,7 +127,7 @@ link = "https://hallowelt42.github.io/RadioHub/"
 art = "gross"
 kennung = "radiohub"
 gruppe = "video-und-ton"
-platz = 3
+platz = 4
 handlung = "anhoeren"
 satz = { de = "Internetradio und Podcasts in HiFi-Optik", en = "Internet radio and podcasts with a hi-fi look" }
 beschreibung = { de = "Über 50.000 Sender und deine Podcasts, bedient wie eine HiFi-Anlage. RadioHub Basic läuft sofort im Browser. RadioHub PRO ist für den eigenen kleinen Server gemacht, nimmt Sendungen auf und spult laufendes Radio zurück.", en = "More than 50,000 stations plus your podcasts, with the controls of a hi-fi system. RadioHub Basic runs right in your browser. RadioHub PRO is made for your own small server, records shows and rewinds live radio." }
@@ -263,7 +263,7 @@ repo = "kellerwolke"
 art = "gross"
 kennung = "kellerwolke"
 gruppe = "lesen-und-ordnen"
-platz = 12
+platz = 13
 handlung = "einrichten"
 satz = { de = "Der eigene Dateispeicher für Familie und Haushalt", en = "Your own file storage for family and home" }
 beschreibung = { de = "Fotos, Dokumente und Videos liegen auf deinem eigenen Server. Du erreichst sie im Browser oder über WebDAV wie ein Laufwerk. Kellerwolke läuft mit Docker.", en = "Photos, documents and videos live on your own server. Reach them in your browser or through WebDAV, just like a drive. Kellerwolke runs with Docker." }
@@ -283,7 +283,7 @@ repo = "Pinnwand"
 art = "gross"
 kennung = "pinnwand"
 gruppe = "lesen-und-ordnen"
-platz = 11
+platz = 12
 handlung = "einrichten"
 satz = { de = "Aufgaben planen und Zeit erfassen", en = "Plan tasks and track time" }
 beschreibung = { de = "Boards mit Karten, Terminen und Checklisten, für dich allein oder mit anderen. Die Arbeitszeit misst du direkt an der Karte. Pinnwand arbeitet mit der Kellerwolke zusammen, dort liegen Konten und Dateien.", en = "Boards with cards, dates and checklists, for yourself or together with others. Track your working time right on the card. Pinnwand works together with Kellerwolke, which holds the accounts and files." }
@@ -306,7 +306,7 @@ technik = ["Svelte", "Python"]
 art = "gross"
 kennung = "buecherfreunde"
 gruppe = "lesen-und-ordnen"
-platz = 9
+platz = 10
 handlung = "einrichten"
 satz = { de = "Die eigene Bibliothek, vom Regal bis zum Vorlesen", en = "Your own library, from the shelf to reading aloud" }
 beschreibung = { de = "PDF, EPUB und Textdateien stehen in einem Regal, gemacht für 50.000 Bücher und mehr. Lesen, markieren und suchen geht am Rechner und am Telefon. BücherFreunde läuft mit Docker auf dem Raspberry Pi oder dem Mac.", en = "PDF, EPUB and text files share one shelf, built for 50,000 books and more. Read, highlight and search on your computer or your phone. BücherFreunde runs with Docker on a Raspberry Pi or a Mac." }
@@ -339,7 +339,7 @@ link = "https://chromewebstore.google.com/detail/favgrid-premium-speed-dia/geejn
 art = "gross"
 kennung = "favmanager"
 gruppe = "lesen-und-ordnen"
-platz = 14
+platz = 15
 handlung = "installieren"
 satz = { de = "Lieblingsseiten als Kacheln in jedem neuen Tab", en = "Your favourite sites as tiles in every new tab" }
 beschreibung = { de = "Jeder neue Tab zeigt deine Favoriten, in Gruppen sortiert und vor deinem eigenen Hintergrund. Alles bleibt in deinem Browser. Im Store heißt die Erweiterung FavGrid.", en = "Every new tab shows your favourites, sorted into groups in front of your own background. Everything stays in your browser. In the store, the extension is called FavGrid." }
@@ -367,7 +367,7 @@ link = "https://hallowelt42.github.io/MarkdownCraft/"
 art = "gross"
 kennung = "markdowncraft"
 gruppe = "lesen-und-ordnen"
-platz = 4
+platz = 5
 handlung = "ausprobieren"
 satz = { de = "Notizen und Wiki, auch mit der Hand geschrieben", en = "Notes and a wiki, handwriting included" }
 beschreibung = { de = "Tippen am Rechner oder auf dem Tablet mit dem Stift direkt auf die Seite schreiben. Deine Texte sind einfache Textdateien, die auch andere Programme lesen. MarkdownCraft Basic läuft sofort im Browser, MarkdownCraft Pro gleicht alle Geräte über deinen eigenen Server ab.", en = "Type on your computer or write on the page with a pen on your tablet. Your texts are plain text files that other programs can read, too. MarkdownCraft Basic runs right in your browser, MarkdownCraft Pro syncs all your devices through your own server." }
@@ -387,7 +387,7 @@ repo = "nachschlag"
 art = "gross"
 kennung = "nachschlag"
 gruppe = "lesen-und-ordnen"
-platz = 10
+platz = 11
 handlung = "einrichten"
 satz = { de = "Ganze Lexika lesen und durchsuchen, auch ohne Internet", en = "Read and search whole encyclopedias, even without internet" }
 beschreibung = { de = "Viele Lexika, Handbücher und Kurse gibt es frei als ZIM-Datei. Nachschlag lädt sie auf deinen Rechner und macht daraus ein Nachschlagewerk für den Browser. Es läuft mit Docker in deinem eigenen Netz.", en = "Many encyclopedias, manuals and courses are freely available as ZIM files. Nachschlag downloads them to your computer and turns them into a reference work for your browser. It runs with Docker on your own network." }
@@ -407,7 +407,7 @@ repo = "scanstation"
 art = "gross"
 kennung = "scanstation"
 gruppe = "lesen-und-ordnen"
-platz = 13
+platz = 14
 handlung = "einrichten"
 satz = { de = "Ein Scanner für alle Geräte im Haus", en = "One scanner for every device at home" }
 beschreibung = { de = "Papier einlegen, der Scan startet von selbst. Im Browser drehst und ordnest du die Seiten und speicherst sie als PDF. Die Scanstation läuft auf dem Mac, an dem der Scanner hängt.", en = "Put in the paper and the scan starts by itself. In your browser you rotate and sort the pages and save them as a PDF. Scanstation runs on the Mac your scanner is connected to." }
@@ -457,6 +457,27 @@ satz = { de = "Magazin mit Anleitungen, Messungen und Erfahrungen rund um Techni
 titel = "Alltag und Spiel"
 text = "Wetter, Farben und eine Runde Klötze."
 begleittext = "Helfer für jeden Tag: eine eigenständige Wetter-App samt Mini-Wetter im Browser, Farbpaletten aus Bildern ohne Upload und Klotz, das Block-Puzzle für zwischendurch."
+
+[[gruppe.projekt]]
+name = "Strombrise"
+info = "Strom und Wetter in Deutschland auf einer lebendigen Karte, direkt im Browser"
+icon = "strombrise.svg"
+repo = "strombrise"
+link = "https://hallowelt42.github.io/strombrise/"
+
+[gruppe.projekt.seite]
+art = "gross"
+kennung = "strombrise"
+gruppe = "alltag"
+platz = 3
+handlung = "ansehen"
+satz = { de = "Woher kommt gerade der Strom? Eine Karte mit Wind, Sonne und Kraftwerken", en = "Where is the power coming from right now? A map of wind, sun and power plants" }
+beschreibung = { de = "Auf der Karte drehen sich die Windräder, daneben stehen Solarparks, Kraftwerke und der Handel mit den Nachbarn. Darüber ziehen Regen, Wolken und Wind. Mit dem Zeitregler gehst du zurück bis gestern oder voraus in die Vorhersage.", en = "Wind turbines spin on the map, next to solar parks, power plants and the trade with neighbouring countries. Rain, clouds and wind drift across. Drag the time slider back to yesterday or ahead into the forecast. The app itself is in German." }
+staerken = [
+  { symbol = "uhr", titel = { de = "Günstige Stunden", en = "Cheap hours" }, text = { de = "Zeigt, wann Strom an der Börse am wenigsten kostet", en = "Shows when power is cheapest on the exchange" } },
+  { symbol = "lesen", titel = { de = "Kraftwerke erklärt", en = "Power plants explained" }, text = { de = "Acht Arten mit Schnittbild und Legende", en = "Eight types with a cutaway drawing and labels" } },
+  { symbol = "telefon", titel = { de = "Auch am Telefon", en = "On your phone, too" }, text = { de = "Lässt sich wie eine App installieren", en = "Installs just like an app" } },
+]
 
 [[gruppe.projekt]]
 name = "Wetterwarte"
@@ -628,7 +649,7 @@ link = "https://hallowelt42.github.io/Strukturblick/"
 art = "gross"
 kennung = "strukturblick"
 gruppe = "entwickler"
-platz = 7
+platz = 8
 handlung = "ausprobieren"
 satz = { de = "JSON, CSV und YAML als Baum und Tabelle", en = "JSON, CSV and YAML as a tree and a table" }
 beschreibung = { de = "Datei öffnen und sehen, was drinsteckt: als Baum, als Tabelle oder im Editor. Was du in der einen Ansicht änderst, steht sofort in allen anderen. Im Browser bleiben deine Daten auf deinem Gerät.", en = "Open a file and see what's inside, as a tree, as a table or in the editor. Change something in one view and all the others follow. In the browser, your data stays on your device." }
@@ -673,7 +694,7 @@ technik = ["HTML", "CSS", "JavaScript"]
 art = "gross"
 kennung = "hifi-regler"
 gruppe = "video-und-ton"
-platz = 5
+platz = 6
 handlung = "ausprobieren"
 satz = { de = "Regler, Zeiger und Anzeigen wie an echten Geräten", en = "Knobs, needles and displays like on real equipment" }
 beschreibung = { de = "Drehregler, Kippschalter, Pegel und Leuchtziffern zum Anfassen, gebaut mit HTML, CSS und SVG. Die Vorführung reicht vom einzelnen Knopf bis zum ganzen Studio. Ausprobieren darf sie jeder, für eigene Projekte frag bitte vorher.", en = "Knobs, toggle switches, level meters and glowing digits you can play with, built with HTML, CSS and SVG. The demo goes from a single button to a whole studio. Everyone is welcome to try it, please ask before using it in your own projects." }
@@ -750,7 +771,7 @@ link = "https://hallowelt42.github.io/Designkatalog/"
 art = "gross"
 kennung = "designkatalog"
 gruppe = "entwickler"
-platz = 6
+platz = 7
 handlung = "ansehen"
 satz = { de = "Ganze Designs zum Durchblättern und Ausprobieren", en = "Complete designs to browse and try out" }
 beschreibung = { de = "Jedes Design ist ein fertiger Baukasten mit Schriften, Formularen, Bausteinen und Effekten. Beispielseiten zeigen, wie es als Blog, als Nachrichtenseite oder als Programm am Rechner wirkt.", en = "Every design is a complete kit with type, forms, components and effects. Sample pages show how it looks as a blog, a news site or a desktop program." }
