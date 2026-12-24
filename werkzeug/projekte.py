@@ -94,6 +94,7 @@ class Angaben:
     """Angaben der Profilseite, die keinem einzelnen Projekt gehören."""
     technik: tuple[str, ...]
     katalog: str
+    sammelseite: str
     unterstuetzen: str
     musik: Musik | None = None
 
@@ -139,7 +140,7 @@ def laden(pfad: pathlib.Path = DATEN) -> Profil:
     musik = angaben.get("musik")
     musik_angabe = (Musik(musik["datei"], musik["titel"], musik["dauer"], tuple(musik["orte"]), angaben["seiten"])
                     if musik else None)
-    return Profil(Angaben(tuple(angaben["technik"]), angaben["katalog"], angaben["unterstuetzen"], musik_angabe),
+    return Profil(Angaben(tuple(angaben["technik"]), angaben["katalog"], angaben["sammelseite"], angaben["unterstuetzen"], musik_angabe),
                   gruppen, listen)
 
 

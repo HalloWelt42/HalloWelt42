@@ -32,6 +32,7 @@
 [profil]
 technik = ["Python", "FastAPI", "Svelte 5", "TypeScript", "Swift", "Docker", "Raspberry Pi", "MLX"]
 katalog = "https://github.com/HalloWelt42/HalloWelt42/blob/master/projekte.md"
+sammelseite = "https://hallowelt42.github.io/"
 unterstuetzen = "https://ko-fi.com/HalloWelt42"
 seiten = "https://hallowelt42.github.io/HalloWelt42/"
 

@@ -210,6 +210,8 @@ def bauen(auswahl: Auswahl, ordner: str) -> Ergebnis:
              musik.link if musik else None))
     e.zeile((e.bild("monitor.svg", signalmonitor(auswahl)), VOLL,
              "Signalmonitor: " + ", ".join(p.name for p in auswahl.projekte), None))
+    e.zeile((e.bild("sammelseite.svg", taste_breit("ANSEHEN UND AUSPROBIEREN", "pfeil", VOLL)), VOLL,
+             "Alle Projekte ansehen und ausprobieren", auswahl.link_sammelseite))
     e.zeile((e.bild("abschnitt.svg", abschnitt("AUSGEWÄHLTE PROJEKTE", f"{len(auswahl.projekte):02d} KANÄLE")),
              VOLL, "Ausgewählte Projekte", None))
     f = auswahl.fokus

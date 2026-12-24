@@ -162,8 +162,8 @@ def _herz(x: float, y: float, farbe: str) -> str:
             f'fill="{farbe}" transform="translate(0,-7)"/>')
 
 
-def taste_breit(beschriftung: str, symbol: str) -> str:
-    b, h = HALB, 66
+def taste_breit(beschriftung: str, symbol: str, b: int = HALB) -> str:
+    h = 66
     teile = [f'<path d="{fase(0, 0, b, h, 7)}" fill="{KANTE_DUNKEL}"/>', platte(fase(2, 2, b - 4, h - 4, 6))]
     for x, y in ((16, 33), (b - 16, 33)):
         teile.append(schraube(x, y, 40, 4.6))

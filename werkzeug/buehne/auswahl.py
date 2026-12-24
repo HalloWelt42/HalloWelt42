@@ -12,6 +12,7 @@ from projekte import Musik, Profil, Projekt
 class Auswahl:
     projekte: tuple[Projekt, ...]
     technik: tuple[str, ...]
+    link_sammelseite: str
     link_alle: str
     link_unterstuetzen: str
     anzahl_gesamt: int
@@ -57,6 +58,7 @@ def laden(profil: Profil | None = None) -> Auswahl:
     return Auswahl(
         projekte=top,
         technik=profil.angaben.technik,
+        link_sammelseite=profil.angaben.sammelseite,
         link_alle=profil.angaben.katalog,
         link_unterstuetzen=profil.angaben.unterstuetzen,
         anzahl_gesamt=sum(len(g.projekte) for g in profil.katalog_gruppen),  # so viele zeigt der Katalog
