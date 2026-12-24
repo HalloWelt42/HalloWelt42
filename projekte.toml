@@ -28,6 +28,7 @@
 #           gruppe        Kennung einer [[seitengruppe]]; satz: ein Satz für Kachel und Startseite
 #           nur "gross":  platz (Reihenfolge), handlung (Beschriftung der Haupttaste), beschreibung, staerken, videos
 # Buch:     [[buch]] in der Reihenfolge des Regals; begleitmaterial nennt ein öffentliches Repo
+#           Ein Buch ohne fertige Ausgabe bekommt in_arbeit = true statt seiten
 
 [profil]
 technik = ["Python", "FastAPI", "Svelte 5", "TypeScript", "Swift", "Docker", "Raspberry Pi", "MLX"]
@@ -861,6 +862,13 @@ titel = "Voyager 1"
 untertitel = "Die weiteste Reise der Menschheit"
 seiten = 63
 satz = { de = "Die Geschichte der Raumsonde vom Start 1977 bis in den Raum zwischen den Sternen", en = "The story of the space probe from its launch in 1977 to the space between the stars" }
+
+[[buch]]
+kennung = "zahlenreich-uebungsbuch"
+titel = "Zahlenreich - Das Übungsbuch"
+untertitel = "Mathematik zum Hineinschreiben, Klasse 5 bis 12"
+in_arbeit = true
+satz = { de = "Rechnen, zeichnen und knobeln von Klasse 5 bis 12, mit Lösungen, die auch das Warum erklären", en = "Calculate, draw and puzzle your way from grade 5 to 12, with solutions that also explain why" }
 
 [[liste]]
 titel = "Weitere Projekte"
