@@ -29,6 +29,7 @@
 #           nur "gross":  platz (Reihenfolge), handlung (Beschriftung der Haupttaste), beschreibung, staerken, videos
 # Buch:     [[buch]] in der Reihenfolge des Regals; begleitmaterial nennt ein öffentliches Repo
 #           Ein Buch ohne fertige Ausgabe bekommt in_arbeit = true statt seiten
+#           auflage nennt die Auflage ab der zweiten; epub = true, wenn neben dem PDF ein EPUB am Release "buecher" liegt
 
 [profil]
 technik = ["Python", "FastAPI", "Svelte 5", "TypeScript", "Swift", "Docker", "Raspberry Pi", "MLX"]
@@ -830,7 +831,9 @@ satz = { de = "Schnittstellen so beschreiben, dass andere sie gern benutzen", en
 kennung = "hexagonal"
 titel = "Hexagonal"
 untertitel = "Vom Sechseck in der Natur zur Spielwelt auf der Kugel"
-seiten = 187
+seiten = 224
+auflage = 2
+epub = true
 satz = { de = "Gitter, Koordinaten und Spielmechanik, von der Bienenwabe bis zum Planeten", en = "Grids, coordinates and game mechanics, from the honeycomb to the planet" }
 begleitmaterial = "Hexagonal_Begleitmaterial_zum_Buch"
 
