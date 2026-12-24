@@ -810,7 +810,9 @@ begleitmaterial = "Grundstein_Begleitmaterial_zum_Buch"
 kennung = "technologie-kompendium"
 titel = "Technologie-Kompendium"
 untertitel = "Eine erzählte Gesamtschau von Wissenschaft und Technik"
-seiten = 1242
+seiten = 1542
+auflage = 2
+epub = true
 satz = { de = "Von den Naturgesetzen bis an die Grenzen des Wissens, geschrieben für Neugierige", en = "From the laws of nature to the edge of knowledge, written for curious people" }
 
 [[buch]]
