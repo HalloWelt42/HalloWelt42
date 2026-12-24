@@ -478,6 +478,9 @@ staerken = [
   { symbol = "lesen", titel = { de = "Kraftwerke erklärt", en = "Power plants explained" }, text = { de = "Acht Arten mit Schnittbild und Legende", en = "Eight types with a cutaway drawing and labels" } },
   { symbol = "telefon", titel = { de = "Auch am Telefon", en = "On your phone, too" }, text = { de = "Lässt sich wie eine App installieren", en = "Installs just like an app" } },
 ]
+videos = [
+  { youtube = "_dI3KzbgGkQ", titel = { de = "Strombrise in zwei Minuten", en = "Strombrise in two minutes (in German)" } },
+]
 
 [[gruppe.projekt]]
 name = "Wetterwarte"
