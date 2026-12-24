@@ -870,8 +870,20 @@ satz = { de = "Die Geschichte der Raumsonde vom Start 1977 bis in den Raum zwisc
 kennung = "zahlenreich-uebungsbuch"
 titel = "Zahlenreich - Das Übungsbuch"
 untertitel = "Mathematik zum Hineinschreiben, Klasse 5 bis 12"
-in_arbeit = true
+seiten = 1585
+epub = true
 satz = { de = "Rechnen, zeichnen und knobeln von Klasse 5 bis 12, mit Lösungen, die auch das Warum erklären", en = "Calculate, draw and puzzle your way from grade 5 to 12, with solutions that also explain why" }
+teile = [
+  { kennung = "zahlenreich-uebungsbuch-leseprobe", titel = { de = "Leseprobe", en = "Sample" }, seiten = 41 },
+  { kennung = "zahlenreich-uebungsbuch-klasse-05", titel = { de = "Klasse 5", en = "Grade 5" }, seiten = 196 },
+  { kennung = "zahlenreich-uebungsbuch-klasse-06", titel = { de = "Klasse 6", en = "Grade 6" }, seiten = 192 },
+  { kennung = "zahlenreich-uebungsbuch-klasse-07", titel = { de = "Klasse 7", en = "Grade 7" }, seiten = 199 },
+  { kennung = "zahlenreich-uebungsbuch-klasse-08", titel = { de = "Klasse 8", en = "Grade 8" }, seiten = 184 },
+  { kennung = "zahlenreich-uebungsbuch-klasse-09", titel = { de = "Klasse 9", en = "Grade 9" }, seiten = 182 },
+  { kennung = "zahlenreich-uebungsbuch-klasse-10", titel = { de = "Klasse 10", en = "Grade 10" }, seiten = 202 },
+  { kennung = "zahlenreich-uebungsbuch-klasse-11", titel = { de = "Klasse 11", en = "Grade 11" }, seiten = 228 },
+  { kennung = "zahlenreich-uebungsbuch-klasse-12", titel = { de = "Klasse 12", en = "Grade 12" }, seiten = 233 },
+]
 
 [[liste]]
 titel = "Weitere Projekte"
