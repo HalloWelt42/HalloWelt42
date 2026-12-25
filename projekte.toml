@@ -887,6 +887,42 @@ teile = [
   { kennung = "zahlenreich-uebungsbuch-klasse-12", titel = { de = "Klasse 12", en = "Grade 12" }, seiten = 233 },
 ]
 
+[[buch]]
+kennung = "kraeftespiel"
+titel = "Kräftespiel - Das Übungsbuch"
+untertitel = "Physik zum Mitdenken und Ausprobieren, Klasse 5 bis 12"
+seiten = 1649
+epub = true
+satz = { de = "Vom ersten Stromkreis bis zu den Quanten, mit Versuchen für zu Hause und Lösungen, die auch das Warum erklären", en = "From the first circuit to quantum physics, with experiments for home and solutions that also explain why" }
+teile = [
+  { kennung = "kraeftespiel-leseprobe", titel = { de = "Leseprobe", en = "Sample" }, seiten = 42 },
+  { kennung = "kraeftespiel-klasse-05-06", titel = { de = "Klasse 5/6", en = "Grade 5/6" }, seiten = 196 },
+  { kennung = "kraeftespiel-klasse-07", titel = { de = "Klasse 7", en = "Grade 7" }, seiten = 201 },
+  { kennung = "kraeftespiel-klasse-08", titel = { de = "Klasse 8", en = "Grade 8" }, seiten = 200 },
+  { kennung = "kraeftespiel-klasse-09", titel = { de = "Klasse 9", en = "Grade 9" }, seiten = 231 },
+  { kennung = "kraeftespiel-klasse-10", titel = { de = "Klasse 10", en = "Grade 10" }, seiten = 231 },
+  { kennung = "kraeftespiel-klasse-11", titel = { de = "Klasse 11", en = "Grade 11" }, seiten = 269 },
+  { kennung = "kraeftespiel-klasse-12", titel = { de = "Klasse 12", en = "Grade 12" }, seiten = 350 },
+]
+
+[[buch]]
+kennung = "bitgefluester"
+titel = "Bitgeflüster - Das Übungsbuch"
+untertitel = "Informatik zum Knobeln und Ausprobieren, Klasse 5 bis 12"
+seiten = 1749
+epub = true
+satz = { de = "Von Geheimschrift und Blöcken bis zu Python, Datenbanken und Automaten, mit Lösungen, die auch das Warum erklären", en = "From secret codes and blocks to Python, databases and automata, with solutions that also explain why" }
+teile = [
+  { kennung = "bitgefluester-leseprobe", titel = { de = "Leseprobe", en = "Sample" }, seiten = 54 },
+  { kennung = "bitgefluester-klasse-05-06", titel = { de = "Klasse 5/6", en = "Grade 5/6" }, seiten = 217 },
+  { kennung = "bitgefluester-klasse-07", titel = { de = "Klasse 7", en = "Grade 7" }, seiten = 199 },
+  { kennung = "bitgefluester-klasse-08", titel = { de = "Klasse 8", en = "Grade 8" }, seiten = 200 },
+  { kennung = "bitgefluester-klasse-09", titel = { de = "Klasse 9", en = "Grade 9" }, seiten = 224 },
+  { kennung = "bitgefluester-klasse-10", titel = { de = "Klasse 10", en = "Grade 10" }, seiten = 275 },
+  { kennung = "bitgefluester-klasse-11", titel = { de = "Klasse 11", en = "Grade 11" }, seiten = 288 },
+  { kennung = "bitgefluester-klasse-12", titel = { de = "Klasse 12", en = "Grade 12" }, seiten = 374 },
+]
+
 [[liste]]
 titel = "Weitere Projekte"
 
