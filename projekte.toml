@@ -29,6 +29,7 @@
 #           nur "gross":  platz (Reihenfolge), handlung (Beschriftung der Haupttaste), beschreibung, staerken, videos
 # Buch:     [[buch]] in der Reihenfolge des Regals; begleitmaterial nennt ein öffentliches Repo
 #           Ein Buch ohne fertige Ausgabe bekommt in_arbeit = true statt seiten
+#           projekt: Kennung des großen Projekts, zu dem das Buch gehört; dessen Seite zeigt es auch
 #           auflage nennt die Auflage ab der zweiten; epub = true, wenn neben dem PDF ein EPUB am Release "buecher" liegt
 
 [profil]
@@ -372,7 +373,7 @@ gruppe = "lesen-und-ordnen"
 platz = 6
 handlung = "ausprobieren"
 satz = { de = "Notizen und Wiki, auch mit der Hand geschrieben", en = "Notes and a wiki, handwriting included" }
-beschreibung = { de = "Tippen am Rechner oder auf dem Tablet mit dem Stift direkt auf die Seite schreiben. Deine Texte sind einfache Textdateien, die auch andere Programme lesen. MarkdownCraft Basic läuft sofort im Browser, MarkdownCraft Pro gleicht alle Geräte über deinen eigenen Server ab.", en = "Type on your computer or write on the page with a pen on your tablet. Your texts are plain text files that other programs can read, too. MarkdownCraft Basic runs right in your browser, MarkdownCraft Pro syncs all your devices through your own server." }
+beschreibung = { de = "Tippen am Rechner oder auf dem Tablet mit dem Stift direkt auf die Seite schreiben. Auf der Malfläche zeichnest, malst und konstruierst du mit Pinseln, Ebenen und Hilfslinien. Deine Texte sind einfache Textdateien, die auch andere Programme lesen. MarkdownCraft Basic läuft sofort im Browser, MarkdownCraft Pro gleicht alle Geräte über deinen eigenen Server ab.", en = "Type on your computer or write on the page with a pen on your tablet. On the canvas you sketch, paint and construct with brushes, layers and guides. Your texts are plain text files that other programs can read, too. MarkdownCraft Basic runs right in your browser, MarkdownCraft Pro syncs all your devices through your own server." }
 staerken = [
   { symbol = "stift", titel = { de = "Schreiben wie auf Papier", en = "Write like on paper" }, text = { de = "Füller, Bleistift und Marker, die Hand darf aufliegen", en = "Fountain pen, pencil and marker, and your hand may rest on the screen" } },
   { symbol = "verbinden", titel = { de = "Alles hängt zusammen", en = "Everything connects" }, text = { de = "Seiten verlinken, verschlagworten und wiederfinden", en = "Link pages, tag them and find them again" } },
@@ -946,6 +947,15 @@ teile = [
   { kennung = "bitgefluester-klasse-11", titel = { de = "Klasse 11", en = "Grade 11" }, seiten = 288 },
   { kennung = "bitgefluester-klasse-12", titel = { de = "Klasse 12", en = "Grade 12" }, seiten = 374 },
 ]
+
+[[buch]]
+kennung = "malen-und-konstruieren"
+titel = "Malen und Konstruieren"
+untertitel = "Das Handbuch zur Malfläche"
+projekt = "markdowncraft"
+seiten = 652
+epub = true
+satz = { de = "Vom ersten Strich bis zum Bauplan: jedes Werkzeug, 21 Projekte und viele Aufgaben, Schritt für Schritt mit Bild", en = "From the first stroke to a full plan: every tool, 21 projects and plenty of exercises, step by step with pictures" }
 
 [[liste]]
 titel = "Weitere Projekte"
