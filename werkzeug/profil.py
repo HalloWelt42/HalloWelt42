@@ -40,7 +40,8 @@ def _ablegen(ergebnis: Ergebnis, ordner: str) -> int:
 def readme_schreiben(profil: Profil) -> int:
     ergebnis = regie.bauen(auswahl.laden(profil), GRAFIK)
     anzahl = _ablegen(ergebnis, GRAFIK)
-    README.write_text(f"{HINWEIS}\n\n{ergebnis.readme}", encoding="utf-8")
+    # ganz oben die Adresse der Sammelseite, vom Nutzer so gewünscht
+    README.write_text(f"{profil.angaben.sammelseite.rstrip('/')}\n\n{HINWEIS}\n\n{ergebnis.readme}", encoding="utf-8")
     # Das Logo als bewegtes SVG, außen transparent: für READMEs und Seiten. Als Profilbild nimmt GitHub nur
     # PNG, JPG und GIF, dafür gibt es --profilbild.
     for name, (farbe, hell) in LOGOFARBEN.items():

@@ -690,6 +690,18 @@ staerken = [
 ]
 
 [[gruppe.projekt]]
+name = "Fontify"
+info = "Schriften und Symbole finden, einbinden und eigene Icon-Fonts bauen"
+icon = "fontify.svg"
+repo = "fontify"
+
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "fontify"
+gruppe = "entwickler"
+satz = { de = "Schriften und Symbole finden, einbinden und eigene Icon-Fonts bauen", en = "Find fonts and icons, embed them and build your own icon fonts" }
+
+[[gruppe.projekt]]
 name = "Iconify"
 info = "Icon-Katalog: durchsuchen, kuratieren, als SVG, Sprite oder Schrift ausgeben"
 icon = "iconify.svg"
