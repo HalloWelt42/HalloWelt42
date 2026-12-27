@@ -957,6 +957,15 @@ seiten = 652
 epub = true
 satz = { de = "Vom ersten Strich bis zum Bauplan: jedes Werkzeug, 21 Projekte und viele Aufgaben, Schritt für Schritt mit Bild", en = "From the first stroke to a full plan: every tool, 21 projects and plenty of exercises, step by step with pictures" }
 
+[[buch]]
+kennung = "schreiben-und-ordnen"
+titel = "Schreiben und Ordnen"
+untertitel = "Das Handbuch zu Seiten, Notizen und Büchern"
+projekt = "markdowncraft"
+seiten = 478
+epub = true
+satz = { de = "Von der ersten Zeile bis zum fertigen Rezeptbuch: jede Funktion am Rechner und am iPad, mit Projekten, Aufgaben und Bildern", en = "From the first line to a finished recipe book: every feature on computer and iPad, with projects, exercises and pictures" }
+
 [[liste]]
 titel = "Weitere Projekte"
 
