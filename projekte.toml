@@ -955,6 +955,7 @@ untertitel = "Das Handbuch zur Malfläche"
 projekt = "markdowncraft"
 seiten = 652
 epub = true
+laden = { pdf = "PXGsdpM-z-_JPkdsUQT9eg", epub = "n8gV3TmMom4BU88gcqXnSg", probe = "AcbX8cNB3rH8wrcjG5zYhg" }
 satz = { de = "Vom ersten Strich bis zum Bauplan: jedes Werkzeug, 21 Projekte und viele Aufgaben, Schritt für Schritt mit Bild", en = "From the first stroke to a full plan: every tool, 21 projects and plenty of exercises, step by step with pictures" }
 
 [[buch]]
