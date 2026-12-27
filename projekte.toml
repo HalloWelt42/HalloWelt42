@@ -828,6 +828,7 @@ kennung = "grundstein"
 titel = "Grundstein"
 untertitel = "Modernes PHP von der Installation bis zur sauberen Architektur"
 seiten = 1412
+laden = { pdf = "3e7gjve2FiVqUGUaxU2_4Q", probe = "Fap2En2wgeBahXBZU3yJuw" }
 satz = { de = "Vom ersten Skript bis zum sauber gebauten Backend, jedes Beispiel ist mit PHP 8.4 geprüft", en = "From your first script to a cleanly built backend, every example checked with PHP 8.4" }
 begleitmaterial = "Grundstein_Begleitmaterial_zum_Buch"
 
@@ -838,6 +839,7 @@ untertitel = "Eine erzählte Gesamtschau von Wissenschaft und Technik"
 seiten = 1542
 auflage = 2
 epub = true
+laden = { pdf = "u7ujKWlcxb7NEGIu7KhvJg", epub = "OsSRDquZAQWC7V4QQGww5A", probe = "o_ICGBZ2BcqdGVDh9Xq8Qw" }
 satz = { de = "Von den Naturgesetzen bis an die Grenzen des Wissens, geschrieben für Neugierige", en = "From the laws of nature to the edge of knowledge, written for curious people" }
 
 [[buch]]
@@ -845,6 +847,7 @@ kennung = "ki-modelle-lokal"
 titel = "KI-Modelle lokal"
 untertitel = "Nachschlagewerk lokal lauffähiger Modelle"
 seiten = 703
+laden = { pdf = "sGkXcwV4gF3Y8UGBQx51eA", probe = "vce4XFal3WE3FZTT7M7R5A" }
 satz = { de = "119 Modelle für den eigenen Rechner mit Steckbrief, Speicherbedarf und Fallstricken, Stand 3. November 2026", en = "119 models for your own computer with profiles, memory needs and pitfalls, as of 3 November 2026" }
 
 [[buch]]
@@ -852,6 +855,7 @@ kennung = "api-dokumentation"
 titel = "API-Dokumentation"
 untertitel = "Vom HTTP-Request zur lebendigen Referenz"
 seiten = 236
+laden = { pdf = "Z5jKVMAm5N7NF_5Xsrq4dQ", probe = "jFbEA5t7HE8BucbqkTIt0Q" }
 satz = { de = "Schnittstellen so beschreiben, dass andere sie gern benutzen", en = "How to describe interfaces so that others enjoy using them" }
 
 [[buch]]
@@ -861,6 +865,7 @@ untertitel = "Vom Sechseck in der Natur zur Spielwelt auf der Kugel"
 seiten = 224
 auflage = 2
 epub = true
+laden = { pdf = "M_45wznYpSPlie5986jmdg", epub = "BCZVF_nnaeKq8HM4SFsaKw", probe = "W9tSGHvfhIlckZlX11GmRw" }
 satz = { de = "Gitter, Koordinaten und Spielmechanik, von der Bienenwabe bis zum Planeten", en = "Grids, coordinates and game mechanics, from the honeycomb to the planet" }
 begleitmaterial = "Hexagonal_Begleitmaterial_zum_Buch"
 
@@ -869,6 +874,7 @@ kennung = "discord"
 titel = "Discord-Server und Bots"
 untertitel = "Vom ersten eigenen Server bis zum produktiv gehosteten Bot"
 seiten = 148
+laden = { pdf = "--UsPwKNtp6tmDTnSDPu4Q", probe = "g64bbOVFWc52xuDTiyKRdA" }
 satz = { de = "Einen Server einrichten, Rollen verstehen und mit Python einen eigenen Bot bauen", en = "Set up a server, understand roles and build your own bot with Python" }
 
 [[buch]]
@@ -876,6 +882,7 @@ kennung = "llms-in-der-praxis"
 titel = "LLMs in der Praxis"
 untertitel = "Vom Konzept zum eigenen Wissensagenten"
 seiten = 134
+laden = { pdf = "HYsA12Qf17vP-vxP7EqRYw", probe = "n1iEgcKUn2RhlordTXAKGQ" }
 satz = { de = "Verstehen, wie Sprachmodelle arbeiten, und einen eigenen Helfer damit bauen", en = "Understand how language models work and build your own assistant with them" }
 begleitmaterial = "LLMs_in_der_Praxis_begleitmaterial_zum_Buch"
 
@@ -884,6 +891,7 @@ kennung = "warum-schweigt-das-all"
 titel = "Warum schweigt das All?"
 untertitel = "Fragen danach, ob wir allein im Universum sind, und mögliche Antworten"
 seiten = 111
+laden = { pdf = "apPWGRAnNn1ikeXLoRQAFA", probe = "YvTXv8YYFDEPNnreovaJHA" }
 satz = { de = "Von der Geburt der Sterne bis zu der Frage, ob die Erde ein Glücksfall ist", en = "From the birth of stars to the question of whether Earth is a lucky accident" }
 
 [[buch]]
@@ -891,6 +899,7 @@ kennung = "voyager-1"
 titel = "Voyager 1"
 untertitel = "Die weiteste Reise der Menschheit"
 seiten = 63
+laden = { pdf = "x4olR9SNY0YuiT4g7yDVmw", probe = "DAZl4d-p2-HZA3xt_L1YLg" }
 satz = { de = "Die Geschichte der Raumsonde vom Start 1977 bis in den Raum zwischen den Sternen", en = "The story of the space probe from its launch in 1977 to the space between the stars" }
 
 [[buch]]
@@ -899,17 +908,18 @@ titel = "Zahlenreich - Das Übungsbuch"
 untertitel = "Mathematik zum Hineinschreiben, Klasse 5 bis 12"
 seiten = 1585
 epub = true
+laden = { pdf = "wcyOozBvnKllZ5q5XnnEqQ", epub = "rcRROSTkhE5poXxusiupqw" }
 satz = { de = "Rechnen, zeichnen und knobeln von Klasse 5 bis 12, mit Lösungen, die auch das Warum erklären", en = "Calculate, draw and puzzle your way from grade 5 to 12, with solutions that also explain why" }
 teile = [
-  { kennung = "zahlenreich-uebungsbuch-leseprobe", titel = { de = "Leseprobe", en = "Sample" }, seiten = 41 },
-  { kennung = "zahlenreich-uebungsbuch-klasse-05", titel = { de = "Klasse 5", en = "Grade 5" }, seiten = 196 },
-  { kennung = "zahlenreich-uebungsbuch-klasse-06", titel = { de = "Klasse 6", en = "Grade 6" }, seiten = 192 },
-  { kennung = "zahlenreich-uebungsbuch-klasse-07", titel = { de = "Klasse 7", en = "Grade 7" }, seiten = 199 },
-  { kennung = "zahlenreich-uebungsbuch-klasse-08", titel = { de = "Klasse 8", en = "Grade 8" }, seiten = 184 },
-  { kennung = "zahlenreich-uebungsbuch-klasse-09", titel = { de = "Klasse 9", en = "Grade 9" }, seiten = 182 },
-  { kennung = "zahlenreich-uebungsbuch-klasse-10", titel = { de = "Klasse 10", en = "Grade 10" }, seiten = 202 },
-  { kennung = "zahlenreich-uebungsbuch-klasse-11", titel = { de = "Klasse 11", en = "Grade 11" }, seiten = 228 },
-  { kennung = "zahlenreich-uebungsbuch-klasse-12", titel = { de = "Klasse 12", en = "Grade 12" }, seiten = 233 },
+  { kennung = "zahlenreich-uebungsbuch-leseprobe", titel = { de = "Leseprobe", en = "Sample" }, seiten = 41, laden = { pdf = "chiz2qEGngWvkxc6sE77Hg", epub = "jqidvswcHqLzUeV4y4vr2g" } },
+  { kennung = "zahlenreich-uebungsbuch-klasse-05", titel = { de = "Klasse 5", en = "Grade 5" }, seiten = 196, laden = { pdf = "6_8u60Xz5HWqNAS_5Aw8Pg", epub = "HNp7IqhSiisQLkGk1OV-Ag" } },
+  { kennung = "zahlenreich-uebungsbuch-klasse-06", titel = { de = "Klasse 6", en = "Grade 6" }, seiten = 192, laden = { pdf = "Y9IZfdUAORgBzrhguezy9g", epub = "jqXTW1vIP1VoRKljiiEp7Q" } },
+  { kennung = "zahlenreich-uebungsbuch-klasse-07", titel = { de = "Klasse 7", en = "Grade 7" }, seiten = 199, laden = { pdf = "2hn1_30qEdNDgyTYTu9Cpw", epub = "jjUw25hwCSQYzcNKwfo4tQ" } },
+  { kennung = "zahlenreich-uebungsbuch-klasse-08", titel = { de = "Klasse 8", en = "Grade 8" }, seiten = 184, laden = { pdf = "jq5m-AAYxK52Knr2DHW6-w", epub = "cqE8Lx7LU7cUMQOyLZsZaQ" } },
+  { kennung = "zahlenreich-uebungsbuch-klasse-09", titel = { de = "Klasse 9", en = "Grade 9" }, seiten = 182, laden = { pdf = "KDzZORdZ3fC6doqrT_swdQ", epub = "b3wDV0yZsxsHc6MJxOYAKg" } },
+  { kennung = "zahlenreich-uebungsbuch-klasse-10", titel = { de = "Klasse 10", en = "Grade 10" }, seiten = 202, laden = { pdf = "uzC4SkueqpSVxLIwDPg1Mg", epub = "NdYoZs30KogkTJx34IPhlQ" } },
+  { kennung = "zahlenreich-uebungsbuch-klasse-11", titel = { de = "Klasse 11", en = "Grade 11" }, seiten = 228, laden = { pdf = "oa9R5o19tezTUDroPF4Yxg", epub = "9X7ej7Jt7JjoOM9tXMB8-A" } },
+  { kennung = "zahlenreich-uebungsbuch-klasse-12", titel = { de = "Klasse 12", en = "Grade 12" }, seiten = 233, laden = { pdf = "bH6FbyFfzsyT__bsSMmX-Q", epub = "gOt6XAioXNPJk5l8QspGhw" } },
 ]
 
 [[buch]]
@@ -918,16 +928,17 @@ titel = "Kräftespiel - Das Übungsbuch"
 untertitel = "Physik zum Mitdenken und Ausprobieren, Klasse 5 bis 12"
 seiten = 1649
 epub = true
+laden = { pdf = "E-bW95pMPUAZ5te1ou7JUw", epub = "ysrgMxUr5uDp36eq87w8jg" }
 satz = { de = "Vom ersten Stromkreis bis zu den Quanten, mit Versuchen für zu Hause und Lösungen, die auch das Warum erklären", en = "From the first circuit to quantum physics, with experiments for home and solutions that also explain why" }
 teile = [
-  { kennung = "kraeftespiel-leseprobe", titel = { de = "Leseprobe", en = "Sample" }, seiten = 42 },
-  { kennung = "kraeftespiel-klasse-05-06", titel = { de = "Klasse 5/6", en = "Grade 5/6" }, seiten = 196 },
-  { kennung = "kraeftespiel-klasse-07", titel = { de = "Klasse 7", en = "Grade 7" }, seiten = 201 },
-  { kennung = "kraeftespiel-klasse-08", titel = { de = "Klasse 8", en = "Grade 8" }, seiten = 200 },
-  { kennung = "kraeftespiel-klasse-09", titel = { de = "Klasse 9", en = "Grade 9" }, seiten = 231 },
-  { kennung = "kraeftespiel-klasse-10", titel = { de = "Klasse 10", en = "Grade 10" }, seiten = 231 },
-  { kennung = "kraeftespiel-klasse-11", titel = { de = "Klasse 11", en = "Grade 11" }, seiten = 269 },
-  { kennung = "kraeftespiel-klasse-12", titel = { de = "Klasse 12", en = "Grade 12" }, seiten = 350 },
+  { kennung = "kraeftespiel-leseprobe", titel = { de = "Leseprobe", en = "Sample" }, seiten = 42, laden = { pdf = "MsoK-LvhbIDYlF7Uy6BqJA", epub = "fMn1VPqZzJQYR-LbDWblmQ" } },
+  { kennung = "kraeftespiel-klasse-05-06", titel = { de = "Klasse 5/6", en = "Grade 5/6" }, seiten = 196, laden = { pdf = "w9NnpeO-Ub1AaiD4ukac8A", epub = "fpgQuVZWI5a_WHdk7ppRgg" } },
+  { kennung = "kraeftespiel-klasse-07", titel = { de = "Klasse 7", en = "Grade 7" }, seiten = 201, laden = { pdf = "tUXrhjA4yMR4-ut34QBEDQ", epub = "2dX6LLe7M2qpD0NLFiQoGA" } },
+  { kennung = "kraeftespiel-klasse-08", titel = { de = "Klasse 8", en = "Grade 8" }, seiten = 200, laden = { pdf = "EajjJz7tvACa48ep59ZfBA", epub = "W5D_Zm1jVZsLO76IuOWFZg" } },
+  { kennung = "kraeftespiel-klasse-09", titel = { de = "Klasse 9", en = "Grade 9" }, seiten = 231, laden = { pdf = "Cuq9S8CLR7-KfAkVkmJohA", epub = "V-hyNCUblcCz1RFtJA0rxw" } },
+  { kennung = "kraeftespiel-klasse-10", titel = { de = "Klasse 10", en = "Grade 10" }, seiten = 231, laden = { pdf = "dqDssv_qfHEPYJ8rBZJarQ", epub = "ZVYHsy4UI7K_z-Xc_7nzBA" } },
+  { kennung = "kraeftespiel-klasse-11", titel = { de = "Klasse 11", en = "Grade 11" }, seiten = 269, laden = { pdf = "kD4G0TC1qWpVDOvox2WFXw", epub = "oTWm2-VqbDyGk-llzUkoWA" } },
+  { kennung = "kraeftespiel-klasse-12", titel = { de = "Klasse 12", en = "Grade 12" }, seiten = 350, laden = { pdf = "1YJqUXJPx02mx0_F_coC6A", epub = "PhU7ncbSuzwTAkL0fRVV8A" } },
 ]
 
 [[buch]]
@@ -936,16 +947,17 @@ titel = "Bitgeflüster - Das Übungsbuch"
 untertitel = "Informatik zum Knobeln und Ausprobieren, Klasse 5 bis 12"
 seiten = 1749
 epub = true
+laden = { pdf = "Dgu05WZGVnY3Jpx-ovCtsg", epub = "4gEv7SPVQ-Cq7dLAM09FWA" }
 satz = { de = "Von Geheimschrift und Blöcken bis zu Python, Datenbanken und Automaten, mit Lösungen, die auch das Warum erklären", en = "From secret codes and blocks to Python, databases and automata, with solutions that also explain why" }
 teile = [
-  { kennung = "bitgefluester-leseprobe", titel = { de = "Leseprobe", en = "Sample" }, seiten = 54 },
-  { kennung = "bitgefluester-klasse-05-06", titel = { de = "Klasse 5/6", en = "Grade 5/6" }, seiten = 217 },
-  { kennung = "bitgefluester-klasse-07", titel = { de = "Klasse 7", en = "Grade 7" }, seiten = 199 },
-  { kennung = "bitgefluester-klasse-08", titel = { de = "Klasse 8", en = "Grade 8" }, seiten = 200 },
-  { kennung = "bitgefluester-klasse-09", titel = { de = "Klasse 9", en = "Grade 9" }, seiten = 224 },
-  { kennung = "bitgefluester-klasse-10", titel = { de = "Klasse 10", en = "Grade 10" }, seiten = 275 },
-  { kennung = "bitgefluester-klasse-11", titel = { de = "Klasse 11", en = "Grade 11" }, seiten = 288 },
-  { kennung = "bitgefluester-klasse-12", titel = { de = "Klasse 12", en = "Grade 12" }, seiten = 374 },
+  { kennung = "bitgefluester-leseprobe", titel = { de = "Leseprobe", en = "Sample" }, seiten = 54, laden = { pdf = "My5_iArTu7yiIc9JDU5P9A", epub = "6VvruBYewsthZnZNHr0QjA" } },
+  { kennung = "bitgefluester-klasse-05-06", titel = { de = "Klasse 5/6", en = "Grade 5/6" }, seiten = 217, laden = { pdf = "h8BLOI8ad_lWYw9E0QjYTA", epub = "osTMQwOl5aSRvdbhNTghGA" } },
+  { kennung = "bitgefluester-klasse-07", titel = { de = "Klasse 7", en = "Grade 7" }, seiten = 199, laden = { pdf = "POZejGA9aQ-7zJ9GRbUVHQ", epub = "kJGqMUeN1BBT6tpcVGDRfQ" } },
+  { kennung = "bitgefluester-klasse-08", titel = { de = "Klasse 8", en = "Grade 8" }, seiten = 200, laden = { pdf = "ExxxFu6zsvfjdGEw2gypOw", epub = "TIcMoXO3LqgghBzGysol7w" } },
+  { kennung = "bitgefluester-klasse-09", titel = { de = "Klasse 9", en = "Grade 9" }, seiten = 224, laden = { pdf = "w_PQ3P3xNPCZnoWZJNGbOw", epub = "d1E8I5jebde3LHq6Ae24IQ" } },
+  { kennung = "bitgefluester-klasse-10", titel = { de = "Klasse 10", en = "Grade 10" }, seiten = 275, laden = { pdf = "YdxiZnUFws72mutSDh83Og", epub = "dOb00WGco1_B4eV0gqb6IQ" } },
+  { kennung = "bitgefluester-klasse-11", titel = { de = "Klasse 11", en = "Grade 11" }, seiten = 288, laden = { pdf = "UPzbMoR0J2hq1Jc-4xV37A", epub = "9aNvi0r6ckGSE4dcOiiukA" } },
+  { kennung = "bitgefluester-klasse-12", titel = { de = "Klasse 12", en = "Grade 12" }, seiten = 374, laden = { pdf = "C_Gc5eXfTbU2GWGHwtjQdw", epub = "DG9mdnbxj5FieIy73n1SLQ" } },
 ]
 
 [[buch]]
@@ -965,6 +977,7 @@ untertitel = "Das Handbuch zu Seiten, Notizen und Büchern"
 projekt = "markdowncraft"
 seiten = 478
 epub = true
+laden = { pdf = "ajAUKqsqnPTS3OruV1TKfA", epub = "n3NpBlzQPdBj4OlVwNsx5A", probe = "GKtQIyJMVFmhe61i5WxK_Q" }
 satz = { de = "Von der ersten Zeile bis zum fertigen Rezeptbuch: jede Funktion am Rechner und am iPad, mit Projekten, Aufgaben und Bildern", en = "From the first line to a finished recipe book: every feature on computer and iPad, with projects, exercises and pictures" }
 
 [[liste]]
