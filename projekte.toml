@@ -902,12 +902,14 @@ satz = { de = "KI-Modelle auf dem Mac ordnen, Doppel finden, Platz schaffen", en
 [[buch]]
 kennung = "grundstein"
 titel = "Grundstein"
-untertitel = "Modernes PHP von der Installation bis zur sauberen Architektur"
-seiten = 1412
-laden = { pdf = "3e7gjve2FiVqUGUaxU2_4Q", probe = "Fap2En2wgeBahXBZU3yJuw" }
-satz = { de = "Vom ersten Skript bis zum sauber gebauten Backend, jedes Beispiel ist mit PHP 8.4 geprüft", en = "From your first script to a cleanly built backend, every example checked with PHP 8.4" }
-klappentext = { de = "Dieses Buch bringt dir modernes PHP von Grund auf bei. Du richtest zuerst deine Werkzeuge ein und lernst die Sprache, dann kommen Objektorientierung, Datenbanken, Web und Tests dazu, und am Ende steht eine Architektur, die auch in größeren Projekten hält.\n\nDabei erfährst du immer auch, warum man etwas so macht und nicht anders. Alle Beispiele wurden mit PHP 8.4 ausgeführt und geprüft, du kannst sie also direkt übernehmen und damit weiterbauen. Das Buch passt für den Einstieg genauso wie für alle, die PHP von früher kennen und auf den heutigen Stand kommen wollen.", en = "This book teaches you modern PHP from the ground up. You set up your tools and learn the language first, then object orientation, databases, web and testing follow, and it all leads to an architecture that holds up in larger projects too.\n\nAlong the way you always learn why something is done one way and not another. All examples were run and checked with PHP 8.4, so you can use them directly and build on them. The book suits beginners as well as anyone who knows PHP from earlier days and wants to catch up. The book is written in German." }
-begleitmaterial = "Grundstein_Begleitmaterial_zum_Buch"
+untertitel = "Modernes PHP im KI-Zeitalter"
+seiten = 1420
+auflage = 2
+epub = true
+laden = { pdf = "3e7gjve2FiVqUGUaxU2_4Q", epub = "5Q3jlI5VtrsQBNaytbg3ew", probe = "Fap2En2wgeBahXBZU3yJuw" }
+satz = { de = "PHP 8.5 von der ersten Variablen bis zum abgesicherten Betrieb, mit Tests, Codeanalyse und der KI als Werkzeug", en = "PHP 8.5 from the first variable to a secured live system, with tests, code analysis and AI as a tool" }
+klappentext = { de = "Code schreibt heute auch die KI. Verantworten musst du ihn. Ein Programm kann laufen und trotzdem falsch rechnen oder fremde Daten zeigen, und das gilt für selbst geschriebenen Code genauso wie für einen Vorschlag der KI. Dieses Buch zeigt dir, wie du beides prüfst, bevor deine Nutzer den Fehler finden.\n\nDu lernst PHP 8.5 von der ersten Variablen an und baust dann Schritt für Schritt eine Anwendung für ein Reparatur-Café. Dazu kommen automatische Tests, Codeanalyse, Container, Hosting und Ausrollen, und du sicherst deine Seiten ab, auch mit den Lehren aus PHP2Shell vom Oktober 2026.\n\nDie 2. Auflage ist vollständig überarbeitet. Die Beispiele sind in lauffähigen Containern getestet, und der Anhang nennt offen, welche Fehler in der 1. Auflage steckten.", en = "Today AI writes code too. You are the one who has to answer for it. A program can run and still calculate wrongly or show someone else's data, and that is true for code you wrote yourself just as much as for a suggestion from an AI. This book shows you how to check both before your users find the mistake.\n\nYou learn PHP 8.5 from the very first variable and then build an application for a repair café step by step. Automated tests, code analysis, containers, hosting and deployment follow, and you learn to secure your sites, including the lessons from PHP2Shell in October 2026.\n\nThe second edition is completely revised. The examples are tested in working containers, and the appendix openly lists the mistakes of the first edition. The book is written in German." }
+begleitmaterial = "Grundstein_Begleitmaterial_2_Auflage"
 
 [[buch]]
 kennung = "technologie-kompendium"
