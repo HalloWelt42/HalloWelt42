@@ -741,6 +741,19 @@ gruppe = "entwickler"
 satz = { de = "HTML, CSS und JavaScript schreiben und das Ergebnis sofort sehen, auch ohne Netz", en = "Write HTML, CSS and JavaScript and see the result right away, even offline" }
 
 [[gruppe.projekt]]
+name = "CSS-Werkzeug"
+info = "Flexbox und Grid an echten Oberflächen ausprobieren und als Code mitnehmen"
+icon = "css-werkzeug.svg"
+repo = "css-werkzeug"
+link = "https://hallowelt42.github.io/css-werkzeug/"
+
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "css-werkzeug"
+gruppe = "entwickler"
+satz = { de = "Flexbox und Grid an echten Oberflächen ausprobieren, verstehen und als Code mitnehmen", en = "Try Flexbox and Grid on real layouts, understand them and take the code with you" }
+
+[[gruppe.projekt]]
 name = "Iconify"
 info = "Icon-Katalog: durchsuchen, kuratieren, als SVG, Sprite oder Schrift ausgeben"
 icon = "iconify.svg"
