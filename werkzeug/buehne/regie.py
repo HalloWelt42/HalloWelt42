@@ -158,7 +158,7 @@ def fokus(projekt: Projekt) -> str:
         teile.append(bild(projekt.bild_pfad, fx, fy, fb, fh, "foto"))
         teile.append(f'<path d="{fenster}" fill="none" stroke="url(#mulde)" stroke-width="2.4"/>')
         teile.append(spiegelung(fenster))
-        teile.append(gravurtext(fx, 304, "VORSCHAU  ·  RECHNER, HANDY UND UHR", 9.5, GRAVUR_STUMM, 700, 1.6))
+        teile.append(gravurtext(fx, 304, "VORSCHAU  ·  RECHNER UND HANDY", 9.5, GRAVUR_STUMM, 700, 1.6))
         teile.append(led(fx + fb - 4, 300, GRUEN, 2.6))
     return svg(b, h, f"Im Fokus: {projekt.name}, {projekt.info}", "".join(teile), _defs(), bewegung="")
 
@@ -210,16 +210,13 @@ def bauen(auswahl: Auswahl, ordner: str) -> Ergebnis:
              musik.link if musik else None))
     e.zeile((e.bild("monitor.svg", signalmonitor(auswahl)), VOLL,
              "Signalmonitor: " + ", ".join(p.name for p in auswahl.projekte), None))
-    e.zeile((e.bild("sammelseite.svg", taste_breit("ANSEHEN UND AUSPROBIEREN", "pfeil", VOLL)), VOLL,
-             "Alle Projekte ansehen und ausprobieren", auswahl.link_sammelseite))
-    e.zeile((e.bild("abschnitt.svg", abschnitt("AUSGEWÄHLTE PROJEKTE", f"{len(auswahl.projekte):02d} KANÄLE")),
-             VOLL, "Ausgewählte Projekte", None))
+    e.zeile((e.bild("abschnitt.svg", abschnitt("DIREKT HIN", f"{len(auswahl.projekte):02d} KANÄLE")),
+             VOLL, "Direkt hin", None))
     f = auswahl.fokus
     e.zeile((e.bild(f"{f.schluessel}.svg", fokus(f)), VOLL, f"{f.name}: {f.info}", f.ziel))
     for kanal, p in enumerate(auswahl.ohne_fokus, start=2):
         e.zeile((e.bild(f"{p.schluessel}.svg", einschub_flach(p, kanal)), VOLL, f"{p.name}: {p.info}", p.ziel))
     e.zeile((e.bild("technik.svg", steckfeld(auswahl)), VOLL, "Technik: " + ", ".join(auswahl.technik), None))
-    e.zeile((e.bild("alle.svg", taste_breit("ALLE PROJEKTE", "pfeil")), HALB, "Alle Projekte", auswahl.link_alle),
-            (e.bild("unterstuetzen.svg", taste_breit("UNTERSTÜTZEN", "herz")), HALB, "Unterstützen",
+    e.zeile((e.bild("unterstuetzen.svg", taste_breit("UNTERSTÜTZEN", "herz", VOLL)), VOLL, "Unterstützen",
              auswahl.link_unterstuetzen))
     return e

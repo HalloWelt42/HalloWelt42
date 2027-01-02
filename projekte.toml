@@ -3,7 +3,7 @@
 # Nach jeder Änderung: python3 werkzeug/profil.py (Profil und Katalog) und python3 werkzeug/portfolio.py (PDF)
 #
 # Profil:   technik       Beschriftung des Steckfelds im Rack
-#           katalog       Ziel der Taste "Alle Projekte"
+#           katalog       Adresse des Katalogs aller Projekte
 #           unterstuetzen Ziel der Taste "Unterstützen"
 #           seiten        Adresse dieses Repos auf GitHub Pages (dort liegen Dateien, die der Browser abspielt)
 #           musik         datei (MP3 im Repo), titel, dauer, orte ("start", "katalog"): Abspielfeld im Kopf;
@@ -45,6 +45,37 @@ titel = "Eigene KI-Musik"
 dauer = "04:54"
 orte = ["start", "katalog"]
 
+# Ziele der Profilseite, die kein einzelnes Projekt sind: gleiche Felder wie ein Projekt im Rack
+[[ziel]]
+name = "Alle Projekte"
+info = "Alles an einem Ort: ansehen, ausprobieren, herunterladen"
+icon = "sammelseite.png"
+link = "https://hallowelt42.github.io/"
+top = 1
+akzent = "#ffa400"
+technik = ["Svelte", "TypeScript"]
+fokus = true
+punkte = ["Vieles läuft direkt im Browser", "Große Projekte mit eigener Seite", "Auf Deutsch und Englisch"]
+bild = "bilder/startseite.jpg"
+
+[[ziel]]
+name = "Minigames"
+info = "Flexbox, Grid und Git spielend lernen, dazu Klotz, Puzzta und Brettspiele"
+icon = "minigames.png"
+link = "https://hallowelt42.github.io/minigames/"
+top = 2
+akzent = "#5b9dff"
+technik = ["Svelte", "TypeScript"]
+
+[[ziel]]
+name = "Bücher"
+info = "Eigene Bücher rund um Technik, viele kostenlos als PDF"
+icon = "buecher.svg"
+link = "https://hallowelt42.github.io/buecher/"
+top = 3
+akzent = "#f4c27a"
+technik = ["PDF", "EPUB"]
+
 [[seitengruppe]]
 kennung = "spiele"
 titel = { de = "Spiele und Spaß", en = "Games and fun" }
@@ -75,12 +106,9 @@ name = "TubeVault"
 info = "Das eigene Videoarchiv für zu Hause: abonnieren, laden, ansehen, durchsuchen"
 icon = "tubevault.svg"
 repo = "TubeVault"
-top = 1
+top = 4
 akzent = "#4dffd2"
 technik = ["Python", "Svelte", "Docker"]
-fokus = true
-punkte = ["Abos, die sich selbst pflegen", "Suche nach Wort und nach Bedeutung", "Rechner, Handy und Uhr spielen zusammen"]
-bild = "bilder/tubevault-geraete.jpg"
 
 [gruppe.projekt.seite]
 art = "gross"
@@ -121,7 +149,6 @@ name = "RadioHub"
 info = "Internetradio, Podcasts und Aufnahme mit HiFi-Optik"
 icon = "radiohub.svg"
 repo = "RadioHub"
-top = 2
 akzent = "#5b9dff"
 technik = ["Svelte", "Python", "JavaScript"]
 link = "https://hallowelt42.github.io/RadioHub/"
@@ -301,7 +328,6 @@ name = "BücherFreunde"
 info = "Buchverwaltung für über 50.000 Bücher: suchen, lesen, ordnen"
 icon = "buecherfreunde.svg"
 repo = "BuecherFreunde"
-top = 4
 akzent = "#4f86ff"
 technik = ["Svelte", "Python"]
 
@@ -741,7 +767,6 @@ info = "Regler und Anzeigen im Stil von Effektgeräten, live im Browser"
 icon = "hifi-regler.svg"
 repo = "hifi-regler"
 link = "https://hallowelt42.github.io/hifi-regler/"
-top = 3
 akzent = "#ffa400"
 technik = ["HTML", "CSS", "JavaScript"]
 

@@ -12,8 +12,6 @@ from projekte import Musik, Profil, Projekt
 class Auswahl:
     projekte: tuple[Projekt, ...]
     technik: tuple[str, ...]
-    link_sammelseite: str
-    link_alle: str
     link_unterstuetzen: str
     anzahl_gesamt: int
     anzahl_themen: int
@@ -30,7 +28,7 @@ class Auswahl:
 
 def fehler(profil: Profil) -> list[str]:
     """Was dem Rack fehlt, damit es gebaut werden kann."""
-    top = [p for p in profil.projekte if p.top]
+    top = [p for p in profil.ziele + profil.projekte if p.top]
     meldungen = []
     if not top:
         meldungen.append("Kein Projekt mit top: das Rack bliebe leer")
@@ -54,12 +52,10 @@ def fehler(profil: Profil) -> list[str]:
 
 def laden(profil: Profil | None = None) -> Auswahl:
     profil = profil or projekte.laden()
-    top = tuple(sorted((p for p in profil.projekte if p.top), key=lambda p: p.top))
+    top = tuple(sorted((p for p in profil.ziele + profil.projekte if p.top), key=lambda p: p.top))
     return Auswahl(
         projekte=top,
         technik=profil.angaben.technik,
-        link_sammelseite=profil.angaben.sammelseite,
-        link_alle=profil.angaben.katalog,
         link_unterstuetzen=profil.angaben.unterstuetzen,
         anzahl_gesamt=sum(len(g.projekte) for g in profil.katalog_gruppen),  # so viele zeigt der Katalog
         anzahl_themen=len(profil.katalog_gruppen),

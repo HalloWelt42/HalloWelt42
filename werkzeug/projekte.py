@@ -23,7 +23,7 @@ class Projekt:
     name: str
     info: str
     icon: str
-    repo: str
+    repo: str = ""
     link: str | None = None
     ausblenden: bool = False  # nicht im Katalog zeigen
     # Nur für die Projekte im Rack der Profilseite (siehe Kopf von projekte.toml)
@@ -104,6 +104,7 @@ class Profil:
     angaben: Angaben
     gruppen: tuple[Gruppe, ...]
     listen: tuple[Liste, ...]
+    ziele: tuple[Projekt, ...] = ()  # Ziele der Profilseite, die kein einzelnes Projekt sind
 
     @property
     def projekte(self) -> tuple[Projekt, ...]:
@@ -141,14 +142,14 @@ def laden(pfad: pathlib.Path = DATEN) -> Profil:
     musik_angabe = (Musik(musik["datei"], musik["titel"], musik["dauer"], tuple(musik["orte"]), angaben["seiten"])
                     if musik else None)
     return Profil(Angaben(tuple(angaben["technik"]), angaben["katalog"], angaben["sammelseite"], angaben["unterstuetzen"], musik_angabe),
-                  gruppen, listen)
+                  gruppen, listen, tuple(_projekt(z) for z in daten.get("ziel", [])))
 
 
 def icon_fehler(profil: Profil, formate: set[str]) -> list[str]:
     """Fehlende, doppelt genutzte oder nicht unterstützte Icons."""
     fehler = []
     gesehen: set[str] = set()
-    for projekt in profil.projekte:
+    for projekt in profil.projekte + profil.ziele:
         if not projekt.icon_pfad.is_file():
             fehler.append(f"{projekt.name}: Icon fehlt: icons/{projekt.icon}")
         if projekt.icon_pfad.suffix not in formate:
@@ -160,5 +161,5 @@ def icon_fehler(profil: Profil, formate: set[str]) -> list[str]:
 
 
 def ungenutzte_icons(profil: Profil) -> list[str]:
-    genutzt = {p.icon for p in profil.projekte}
+    genutzt = {p.icon for p in profil.projekte + profil.ziele}
     return sorted(d.name for d in ICONS.iterdir() if d.is_file() and d.name not in genutzt)
