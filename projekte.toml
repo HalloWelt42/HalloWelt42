@@ -702,6 +702,19 @@ gruppe = "entwickler"
 satz = { de = "Schriften und Symbole finden, einbinden und eigene Icon-Fonts bauen", en = "Find fonts and icons, embed them and build your own icon fonts" }
 
 [[gruppe.projekt]]
+name = "Schaufenster"
+info = "Code-Editor mit Live-Vorschau, ganz im Browser und auch ohne Netz"
+icon = "schaufenster.svg"
+repo = "schaufenster"
+link = "https://hallowelt42.github.io/schaufenster/"
+
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "schaufenster"
+gruppe = "entwickler"
+satz = { de = "HTML, CSS und JavaScript schreiben und das Ergebnis sofort sehen, auch ohne Netz", en = "Write HTML, CSS and JavaScript and see the result right away, even offline" }
+
+[[gruppe.projekt]]
 name = "Iconify"
 info = "Icon-Katalog: durchsuchen, kuratieren, als SVG, Sprite oder Schrift ausgeben"
 icon = "iconify.svg"
