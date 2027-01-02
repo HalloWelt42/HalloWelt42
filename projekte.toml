@@ -538,7 +538,7 @@ videos = [
 [[gruppe.projekt]]
 name = "Wetterwarte"
 info = "Eigenständige Wetter-App für Rechner und Handy"
-icon = "wetterwarte.svg"
+icon = "wetterwarte.png"
 repo = "Wetterwarte"
 
 [gruppe.projekt.seite]
@@ -562,7 +562,7 @@ satz = { de = "Das Wetter weltweit, oben in der Leiste des Browsers", en = "Weat
 [[gruppe.projekt]]
 name = "PaläddyFix"
 info = "Farbanalyse und Paletten aus Bildern, läuft im Browser ohne Upload"
-icon = "palaeddyfix.svg"
+icon = "palaeddyfix.png"
 repo = "PalaeddyFix"
 link = "https://hallowelt42.github.io/PalaeddyFix/"
 
@@ -575,7 +575,7 @@ satz = { de = "Holt die Farben aus einem Bild und macht eine Palette daraus", en
 [[gruppe.projekt]]
 name = "Klotz"
 info = "Block-Puzzle, offline und ohne Tracker, direkt im Browser spielbar"
-icon = "klotz.svg"
+icon = "klotz.png"
 repo = "Web-Game-Klotz"
 link = "https://hallowelt42.github.io/Web-Game-Klotz/"
 
