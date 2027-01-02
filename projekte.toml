@@ -754,6 +754,19 @@ gruppe = "entwickler"
 satz = { de = "Flexbox und Grid an echten Oberflächen ausprobieren, verstehen und als Code mitnehmen", en = "Try Flexbox and Grid on real layouts, understand them and take the code with you" }
 
 [[gruppe.projekt]]
+name = "Git-Werkzeug"
+info = "Commit antippen, Vorhaben wählen, passende Git-Befehle mitnehmen"
+icon = "git-werkzeug.svg"
+repo = "git-werkzeug"
+link = "https://hallowelt42.github.io/git-werkzeug/"
+
+[gruppe.projekt.seite]
+art = "klein"
+kennung = "git-werkzeug"
+gruppe = "entwickler"
+satz = { de = "Commit antippen, Vorhaben wählen, passende Git-Befehle mitnehmen", en = "Tap a commit, pick a goal, see what Git does and take the commands with you" }
+
+[[gruppe.projekt]]
 name = "Iconify"
 info = "Icon-Katalog: durchsuchen, kuratieren, als SVG, Sprite oder Schrift ausgeben"
 icon = "iconify.svg"
